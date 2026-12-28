@@ -1,4 +1,4 @@
-This is a [Next.js](https://nextjs.org) portfolio app in the `web` directory. Production deploys use **Vercel** (`npm run vercel-build` copies `Assets/` into `public/assets`, then `next build`). See `Docs/branch-rules.md` for `production` / `development` branches.
+This is a [Next.js](https://nextjs.org) portfolio app in the `web` directory. Production deploys use **Vercel** (`npm run vercel-build` copies `Assets/` into `public/assets`, then `next build`). See [Branch and Release Rules](../Books/Rules-Book/Git-and-Branches-03.md) for `production` / `development` branches.
 
 ## Getting Started
 
