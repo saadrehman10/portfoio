@@ -7,6 +7,7 @@ const tabs = [
   { href: "/admin/categories", label: "Categories", match: ["/admin/categories"] },
   { href: "/admin/projects", label: "Projects", match: ["/admin/projects"] },
   { href: "/admin/homepage", label: "Homepage", match: ["/admin/homepage"] },
+  { href: "/admin/settings", label: "Settings", match: ["/admin/settings"] },
 ];
 
 function isActive(pathname: string, match: string[]) {
@@ -28,7 +29,7 @@ export function AdminShell({ children }: { children: React.ReactNode; hasDraft?:
       <header className="admin-topbar">
         <div className="admin-topbar-brand">
           <p className="admin-brand">Saad Portfolio Admin</p>
-          <p className="admin-status-pill is-live">Categories · Projects · Homepage</p>
+          <p className="admin-status-pill is-live">Categories · Projects · Homepage · Settings</p>
         </div>
         <div className="admin-topbar-actions">
           <a className="pill ghost-light" href="/" target="_blank" rel="noopener noreferrer">

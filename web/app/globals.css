@@ -1460,6 +1460,39 @@ img {
   font: inherit;
 }
 
+.admin-password-field {
+  position: relative;
+  display: block;
+}
+
+.admin-password-field input,
+.admin-form-stack .admin-password-field input:not([type="checkbox"]):not([type="radio"]):not([type="file"]) {
+  width: 100%;
+  padding-right: 72px;
+  box-sizing: border-box;
+}
+
+.admin-password-toggle {
+  position: absolute;
+  top: 50%;
+  right: 8px;
+  transform: translateY(-50%);
+  min-height: 30px;
+  padding: 0 10px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--bg);
+  color: var(--text);
+  font: inherit;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.admin-form-stack.admin-settings-form {
+  max-width: 480px;
+  margin-top: 20px;
+}
+
 .admin-error {
   margin: 0;
   color: #ff7b8a;

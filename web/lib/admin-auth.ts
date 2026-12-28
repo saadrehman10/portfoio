@@ -41,12 +41,11 @@ export function verifySessionValue(token: string | undefined | null, nowSec: num
   return true;
 }
 
-export function verifyAdminCredentials(username: string, password: string) {
-  const expectedUser = process.env.ADMIN_USERNAME ?? "";
-  const expectedPass = process.env.ADMIN_PASSWORD ?? "";
-  if (!expectedUser || !expectedPass) return false;
-  return username === expectedUser && password === expectedPass;
-}
+export {
+  readAdminUsername,
+  saveAdminCredentials,
+  verifyAdminCredentials,
+} from "./admin-credentials";
 
 export async function isAdminSession() {
   await connection();

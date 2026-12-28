@@ -2,6 +2,7 @@
 
 import { useSearchParams } from "next/navigation";
 import { useState } from "react";
+import { PasswordField } from "@/components/admin/PasswordField";
 
 export function AdminLoginForm() {
   const searchParams = useSearchParams();
@@ -44,17 +45,13 @@ export function AdminLoginForm() {
           required
         />
       </label>
-      <label>
-        Password
-        <input
-          type="password"
-          name="password"
-          autoComplete="current-password"
-          value={password}
-          onChange={(e) => setPassword(e.target.value)}
-          required
-        />
-      </label>
+      <PasswordField
+        label="Password"
+        name="password"
+        autoComplete="current-password"
+        value={password}
+        onChange={setPassword}
+      />
       {error && <p className="admin-error">{error}</p>}
       <button type="submit" className="pill solid" disabled={loading}>
         {loading ? "Signing in…" : "Sign in"}

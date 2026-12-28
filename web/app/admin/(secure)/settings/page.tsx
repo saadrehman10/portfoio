@@ -1,5 +1,9 @@
-import { redirect } from "next/navigation";
+import { AdminSettingsForm } from "@/components/admin/AdminSettingsForm";
+import { readAdminUsername } from "@/lib/admin-auth";
 
-export default function AdminSettingsRedirect() {
-  redirect("/admin/homepage");
+export const instant = false;
+export const metadata = { title: "Settings | Admin" };
+
+export default async function AdminSettingsPage() {
+  return <AdminSettingsForm username={await readAdminUsername()} />;
 }

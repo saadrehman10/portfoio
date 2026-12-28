@@ -14,6 +14,7 @@ export function revalidatePublicSite() {
   revalidatePath("/admin/homepage");
   revalidatePath("/admin/reviews");
   revalidatePath("/admin/settings");
+  revalidatePath("/admin");
   revalidatePath("/admin/about");
   revalidatePath("/admin/services");
   revalidatePath("/admin/contact");

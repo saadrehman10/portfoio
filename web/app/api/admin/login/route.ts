@@ -20,7 +20,7 @@ export async function POST(request: Request) {
   const username = body.username?.trim() ?? "";
   const password = body.password ?? "";
 
-  if (!verifyAdminCredentials(username, password)) {
+  if (!(await verifyAdminCredentials(username, password))) {
     return NextResponse.json({ error: "Invalid username or password" }, { status: 401 });
   }
 

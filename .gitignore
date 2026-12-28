@@ -29,6 +29,9 @@ web/public/assets/
 # Local admin uploads stay on disk; commit chosen media through Assets or a dedicated publish step
 web/public/uploads/
 
+# Hashed admin credentials written by Settings
+web/data/admin-credentials.json
+
 # Local Netlify CLI cache (legacy)
 .netlify/
 
