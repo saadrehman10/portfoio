@@ -380,11 +380,12 @@ export function buildDefaultHomepage(): HomepageStore {
       steps: processSteps.map((step) => ({ ...step, enabled: true })),
     },
     trust: {
-      eyebrow: "Client Trust / 04",
-      title: "Reliable delivery. Clear communication.",
+      eyebrow: "Commercial Track Record / 04",
+      title: "Agency-delivered builds. End-to-end technical execution.",
       description:
         "Production feedback from commercial 3D, WebAR, and Unity/Unreal builds delivered as Lead Technical Developer via studio & agency partnerships.",
-      support: "Feedback from real client projects.",
+      support:
+        "Client feedback from commercial contracts managed via my partner agency—where my partner led sales/client operations and I served as Lead Technical Developer.",
       enabled: true,
       reviewIds: ["r22", "r24", "r03", "r08", "r01", "r20", "r12", "r18"],
     },

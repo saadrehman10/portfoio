@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useCallback, useEffect, useId, useRef, useState } from "react";
 import type { PortfolioReview } from "@/lib/portfolio-reviews";
-import { excerptQuote, formatRating } from "@/lib/portfolio-reviews";
+import { excerptQuote, formatRating, REVIEW_ATTRIBUTION } from "@/lib/portfolio-reviews";
 import { usePrefersReducedMotion } from "@/hooks/usePrefersReducedMotion";
 
 const PREVIEW_LEN = 240;
@@ -50,8 +50,9 @@ function ReviewCard({
         </button>
       )}
       <p className="review-contract">{review.contractTitle}</p>
+      {review.role ? <p className="project-role-badge review-role">{review.role}</p> : null}
       <p className="review-meta">
-        Client feedback · Upwork
+        {REVIEW_ATTRIBUTION}
         <span className="quote-meta"> · {review.discipline}</span>
       </p>
       {review.projectSlug ? (

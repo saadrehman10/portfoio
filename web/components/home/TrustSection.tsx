@@ -6,10 +6,11 @@ import { ReviewCarousel } from "./ReviewCarousel";
 
 export function TrustSection({
   reviews,
-  eyebrow = "Client Trust / 04",
-  title = "The work matters. So does the experience.",
+  eyebrow = "Commercial Track Record / 04",
+  title = "Agency-delivered builds. End-to-end technical execution.",
   description = "From first concept to final delivery, I focus on clear communication, thoughtful execution, and results clients feel confident sharing.",
-  support = "Feedback from real client projects.",
+  support =
+    "Client feedback from commercial contracts managed via my partner agency—where my partner led sales/client operations and I served as Lead Technical Developer.",
 }: {
   reviews: PortfolioReview[];
   eyebrow?: string;
@@ -36,10 +37,10 @@ export function TrustSection({
 
       <div className="home-wrap home-trust-footer">
         <p className="home-trust-disclaimer">
-          Note: Commercial projects and client feedback shown above were delivered through partner
-          agency contracts (where my partner managed client acquisition/Upwork accounts and I served
-          as Lead Technical Developer executing 100% of the 3D, engine, and technical deliverables).
-          Source code for client builds remains under NDA.
+          Transparency Note: These reviews were recorded on my partner agency&apos;s Upwork account,
+          which handled client acquisition and account management. I served as the Lead Technical
+          Developer responsible for architecting and building the technical deliverables shown. Source
+          code remains under client NDA.
         </p>
         <p style={{ marginTop: 18 }}>
           <Link className="pill" href="/reviews">

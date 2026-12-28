@@ -1,5 +1,5 @@
 import type { PortfolioReview } from "@/lib/portfolio-reviews";
-import { formatRating } from "@/lib/portfolio-reviews";
+import { formatRating, REVIEW_ATTRIBUTION } from "@/lib/portfolio-reviews";
 
 export function ProjectReviews({
   reviews,
@@ -24,8 +24,9 @@ export function ProjectReviews({
               <span className="review-stars-score">{formatRating(review.rating)}</span>
             </p>
             <p>&ldquo;{review.quote}&rdquo;</p>
+            {review.role ? <p className="project-role-badge review-role">{review.role}</p> : null}
             <strong>
-              Client feedback · Upwork
+              {REVIEW_ATTRIBUTION}
               <span className="quote-meta"> · {review.contractTitle}</span>
             </strong>
             {review.dates && <p className="meta">{review.dates}</p>}

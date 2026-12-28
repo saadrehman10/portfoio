@@ -1,12 +1,13 @@
 import Link from "next/link";
-import { formatRating, getPublicWrittenReviews } from "@/lib/portfolio-reviews";
+import { formatRating, getPublicWrittenReviews, REVIEW_ATTRIBUTION } from "@/lib/portfolio-reviews";
 import { readSiteConfig } from "@/lib/site-config";
 
 export const instant = false;
 
 export const metadata = {
   title: "Client Feedback | Saad ur Rehman",
-  description: "Verified Upwork client feedback transcribed from studio records.",
+  description:
+    "Client feedback from partner-agency commercial contracts, executed by Saad as Lead Technical Developer.",
 };
 
 export default async function ReviewsPage() {
@@ -44,8 +45,9 @@ export default async function ReviewsPage() {
                   <p>&ldquo;{review.quote}&rdquo;</p>
                 </blockquote>
                 <p className="reviews-index-contract">{review.contractTitle}</p>
+                {review.role ? <p className="project-role-badge review-role">{review.role}</p> : null}
                 <p className="meta">
-                  Client feedback · Upwork
+                  {REVIEW_ATTRIBUTION}
                   {review.dates ? ` · ${review.dates}` : ""}
                 </p>
                 <p className="meta">{review.discipline}</p>
@@ -61,6 +63,12 @@ export default async function ReviewsPage() {
               </article>
             ))}
           </div>
+          <p className="home-trust-disclaimer" style={{ marginTop: 36 }}>
+            Transparency Note: These reviews were recorded on my partner agency&apos;s Upwork account,
+            which handled client acquisition and account management. I served as the Lead Technical
+            Developer responsible for architecting and building the technical deliverables shown.
+            Source code remains under client NDA.
+          </p>
           <p style={{ marginTop: 36 }}>
             <Link className="pill" href="/#client-trust">
               Back to homepage trust section

@@ -5,10 +5,14 @@ import type { ProjectResourceLink, ProjectClientInfo } from "./project-client-de
 export type SourceProject = (typeof source.projects)[number];
 export type SourceReview = (typeof source.reviews)[number];
 
+export const REVIEW_ATTRIBUTION =
+  "Partner Agency Contract · Executed by Saad (Lead Technical Developer)";
+
 export type PortfolioReview = SourceReview & {
   projectSlug: string | null;
   sourceProjectTitle: string;
   discipline: string;
+  role?: string;
 };
 
 const projectsById = new Map(source.projects.map((project) => [project.id, project]));
@@ -67,7 +71,8 @@ export function getAllReviews(): PortfolioReview[] {
       projectSlug: slugForSourceId(review.projectId),
       sourceProjectTitle: project?.title ?? review.contractTitle,
       discipline: project?.category ?? "Client work",
-    };
+      role: "role" in review && typeof review.role === "string" ? review.role : undefined,
+    } as PortfolioReview;
   });
 }
 

@@ -774,6 +774,10 @@
   font-size: 15px;
 }
 
+.review-role {
+  margin: 10px 0 8px;
+}
+
 .review-meta {
   margin: 0;
   color: var(--muted);
