@@ -3,6 +3,7 @@ import { Suspense } from "react";
 import { buildDefaultGlobal, buildDefaultPages } from "@/lib/cms/homepage-defaults";
 import { readSiteConfig } from "@/lib/site-config";
 import type { GlobalSiteSettings } from "@/lib/cms/homepage-defaults";
+import { GITHUB_PROFILE_URL, LINKEDIN_PROFILE_URL } from "@/lib/site-links";
 
 const year = new Date().getFullYear();
 const defaultContact = buildDefaultPages().contact;
@@ -57,13 +58,19 @@ function FooterMarkup({
               Download CV
             </a>
             <Link href="/contact">Send a project note</Link>
+            <a href={GITHUB_PROFILE_URL} target="_blank" rel="noopener noreferrer">
+              GitHub
+            </a>
+            <a href={LINKEDIN_PROFILE_URL} target="_blank" rel="noopener noreferrer">
+              LinkedIn
+            </a>
           </nav>
           <div>
             <h3>What I Do</h3>
-            <p className="site-footer-specialty">Unity Development</p>
-            <p className="site-footer-specialty">Unreal Engine</p>
-            <p className="site-footer-specialty">AI / ML / Computer Vision</p>
-            <p className="site-footer-specialty">3D &amp; XR (AR / VR)</p>
+            <p className="site-footer-specialty">Real-Time Simulation (UE5 C++)</p>
+            <p className="site-footer-specialty">Synthetic Data &amp; Computer Vision</p>
+            <p className="site-footer-specialty">Robotics &amp; Telemetry Pipelines</p>
+            <p className="site-footer-specialty">Enterprise XR &amp; 3D Configurators</p>
           </div>
         </div>
 

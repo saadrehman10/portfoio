@@ -17,9 +17,9 @@ const display = Fraunces({
 });
 
 export const metadata: Metadata = {
-  title: "Saad | Unity · Unreal · AI / ML · XR",
+  title: "Saad | Real-Time Simulation · Physical AI · XR",
   description:
-    "Unity and Unreal developer specializing in AI/ML, computer vision, 3D pipelines, and XR (AR/VR) experiences.",
+    "Real-time simulation, Physical AI, Unreal Engine 5, synthetic computer vision, and enterprise XR.",
 }
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {

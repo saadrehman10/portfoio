@@ -367,6 +367,10 @@
   max-width: 36ch;
 }
 
+.home-featured-copy .project-role-badge {
+  margin-top: 8px;
+}
+
 .home-featured-headline {
   margin: 0;
   font-family: var(--font-display), sans-serif;

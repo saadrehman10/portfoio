@@ -6,7 +6,7 @@ export const instant = false;
 export const metadata = {
   title: "Services | Saad ur Rehman",
   description:
-    "Hire for Unity, Unreal Engine, AI/ML computer vision, XR (AR/VR), and 3D visualization.",
+    "Hire for real-time simulation, synthetic computer vision, enterprise XR, and engine tooling.",
 };
 
 export default async function ServicesPage() {

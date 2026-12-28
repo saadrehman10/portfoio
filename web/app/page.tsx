@@ -11,7 +11,7 @@ export const instant = false;
 export async function generateMetadata(): Promise<Metadata> {
   const catalog = await readPortfolio();
   return {
-    title: "Saad ur Rehman | Unity · Unreal · AI / ML · XR",
+    title: "Saad ur Rehman | Real-Time Simulation · Physical AI · XR",
     description: catalog.home.description,
   };
 }
@@ -31,10 +31,15 @@ export default async function HomePage() {
     .map((project) => ({
       slug: project.slug,
       enabled: true,
-      clientLabel: project.categoryLabel || project.category,
+      clientLabel:
+        project.slug === "ue5-lidar-robotics-telemetry"
+          ? "Unreal Engine 5 C++ · Python · ROS 2 / WebSockets"
+          : project.categoryLabel || project.category,
       headline: project.title,
       body: project.summary || project.description || "",
-      cta: "Explore Project",
+      cta: project.links?.[0]?.label || "Explore Project",
+      href: project.links?.[0]?.href || `/work/${project.slug}`,
+      role: project.role,
       mediaSrc: project.cover,
     }));
 

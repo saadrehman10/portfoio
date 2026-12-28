@@ -49,13 +49,42 @@
   ],
   "projects": [
     {
+      "slug": "ue5-lidar-robotics-telemetry",
+      "title": "UE5 Real-Time LiDAR & Robotics Telemetry Bridge",
+      "categoryId": "unreal",
+      "summary": "Open-source UE5 C++ raycast LiDAR and depth-sensor simulator streaming real-time obstacle telemetry to a Python perception pipeline at 90+ FPS.",
+      "description": "Open-source UE5 C++ raycast LiDAR and depth-sensor simulator streaming real-time obstacle telemetry to a Python perception pipeline at 90+ FPS. Featured R&D and open-source simulation work. Repository architecture is being prepared for public release.",
+      "year": "2026",
+      "role": "Sole Unreal & C++ Engineer",
+      "cover": "/assets/Unreal/RTS_Mayram/Screenshot%202026-10-19%20134609.png",
+      "media": [
+        {
+          "src": "/assets/Unreal/RTS_Mayram/Screenshot%202026-10-19%20134609.png",
+          "type": "image"
+        },
+        {
+          "src": "/assets/Unreal/RTS_Mayram/2026-10-15%2009-33-44.mp4",
+          "type": "video"
+        }
+      ],
+      "links": [
+        {
+          "label": "View Architecture & GitHub (Coming Soon)",
+          "href": "https://github.com/saadrehman10"
+        }
+      ],
+      "featured": true,
+      "published": true,
+      "order": -1
+    },
+    {
       "slug": "product-animation-cars",
       "title": "Cars",
       "categoryId": "three-d",
       "summary": "Cars — 3D/Cars.",
       "description": "Cars — 3D/Cars.",
       "year": "2024–2026",
-      "role": "Unity · Unreal · AI / ML · XR",
+      "role": "Lead Technical Developer",
       "cover": "/assets/3D/Cars/Porsche%20911%20Turbo%20CGI%20Animation.mp4",
       "media": [
         {
@@ -75,7 +104,7 @@
       "summary": "Product animation — 3D/Product animation.",
       "description": "Product animation — 3D/Product animation.",
       "year": "2024–2026",
-      "role": "Unity · Unreal · AI / ML · XR",
+      "role": "Lead Technical Developer",
       "cover": "/assets/3D/Product%20animation/1.mp4",
       "media": [
         {
@@ -127,7 +156,7 @@
       "summary": "Organic — 3D/organic.",
       "description": "Organic — 3D/organic.",
       "year": "2024–2026",
-      "role": "Unity · Unreal · AI / ML · XR",
+      "role": "Lead Technical Developer",
       "cover": "/assets/3D/organic/3.mp4",
       "media": [
         {
@@ -147,7 +176,7 @@
       "summary": "AI product — AI/Product.",
       "description": "AI product — AI/Product.",
       "year": "2024–2026",
-      "role": "Unity · Unreal · AI / ML · XR",
+      "role": "Lead Technical Developer",
       "cover": "/assets/AI/Product/Gummy%20Bears.mp4",
       "media": [
         {
@@ -171,7 +200,7 @@
       "summary": "Anime — 3D/Anime_.",
       "description": "Anime — 3D/Anime_.",
       "year": "2024–2026",
-      "role": "Unity · Unreal · AI / ML · XR",
+      "role": "Lead Technical Developer",
       "cover": "/assets/3D/Anime_/2/turnable.mp4",
       "media": [
         {
@@ -203,7 +232,7 @@
       "summary": "Character animation — 3D/character animation.",
       "description": "Character animation — 3D/character animation.",
       "year": "2024–2026",
-      "role": "Unity · Unreal · AI / ML · XR",
+      "role": "Lead Technical Developer",
       "cover": "/assets/3D/character%20animation/dancing%20animation.mp4",
       "media": [
         {
@@ -227,7 +256,7 @@
       "summary": "Robert creatures — 3D/Robert creatures.",
       "description": "Robert creatures — 3D/Robert creatures.",
       "year": "2024–2026",
-      "role": "Unity · Unreal · AI / ML · XR",
+      "role": "Lead Technical Developer",
       "cover": "/assets/3D/Robert%20creatures/Crocodile.jpg",
       "media": [
         {
@@ -263,7 +292,7 @@
       "summary": "Ryan character — 3D/Ryan character Animation.",
       "description": "Ryan character — 3D/Ryan character Animation.",
       "year": "2024–2026",
-      "role": "Unity · Unreal · AI / ML · XR",
+      "role": "Lead Technical Developer",
       "cover": "/assets/3D/Ryan%20character%20Animation/Belly_Charge%20Animation.mp4",
       "media": [
         {
@@ -287,7 +316,7 @@
       "summary": "Thomas bee — 3D/Thomas bee.",
       "description": "Thomas bee — 3D/Thomas bee.",
       "year": "2024–2026",
-      "role": "Unity · Unreal · AI / ML · XR",
+      "role": "Lead Technical Developer",
       "cover": "/assets/3D/Thomas%20bee/alian_1.jpg",
       "media": [
         {
@@ -359,7 +388,7 @@
       "summary": "Trey anime character — 3D/Trey Anime character.",
       "description": "Trey anime character — 3D/Trey Anime character.",
       "year": "2024–2026",
-      "role": "Unity · Unreal · AI / ML · XR",
+      "role": "Lead Technical Developer",
       "cover": "/assets/3D/Trey%20Anime%20character/Fox_Girl_Vrm%20Test.mp4",
       "media": [
         {
@@ -379,7 +408,7 @@
       "summary": "Bird — 3D/Bird.",
       "description": "Bird — 3D/Bird.",
       "year": "2024–2026",
-      "role": "Unity · Unreal · AI / ML · XR",
+      "role": "Lead Technical Developer",
       "cover": "/assets/3D/Bird/red%20kite.mp4",
       "media": [
         {
@@ -403,7 +432,7 @@
       "summary": "Mascot — Mascot.",
       "description": "Mascot — Mascot.",
       "year": "2024–2026",
-      "role": "Unity · Unreal · AI / ML · XR",
+      "role": "Lead Technical Developer",
       "cover": "/assets/Mascot/pose-1.png",
       "media": [
         {
@@ -459,7 +488,7 @@
       "summary": "Horseman — horseman-horse.",
       "description": "Horseman — horseman-horse.",
       "year": "2024–2026",
-      "role": "Unity · Unreal · AI / ML · XR",
+      "role": "Lead Technical Developer",
       "cover": "/assets/horseman-horse/Horse%20animation/2.mp4",
       "media": [
         {
@@ -483,7 +512,7 @@
       "summary": "Low poly — Low poly.",
       "description": "Low poly — Low poly.",
       "year": "2024–2026",
-      "role": "Unity · Unreal · AI / ML · XR",
+      "role": "Lead Technical Developer",
       "cover": "/assets/Low%20poly/Low%20poly%20people%20cheering/Copy%20of%20low-poly-people1.jpg",
       "media": [
         {
@@ -507,7 +536,7 @@
       "summary": "Event visualization — event visualization.",
       "description": "Event visualization — event visualization.",
       "year": "2024–2026",
-      "role": "Unity · Unreal · AI / ML · XR",
+      "role": "Lead Technical Developer",
       "cover": "/assets/event%20visualization/stage%202/stage-2-shot_1.png",
       "media": [
         {
@@ -527,7 +556,7 @@
       "summary": "Industrial visualization — Industrial visualization.",
       "description": "Industrial visualization — Industrial visualization.",
       "year": "2024–2026",
-      "role": "Unity · Unreal · AI / ML · XR",
+      "role": "Lead Technical Developer",
       "cover": "/assets/Industrial%20visualization/2.mp4",
       "media": [
         {
@@ -551,7 +580,7 @@
       "summary": "Blueprint illustrator — 2d/Blueprint Illustrator.",
       "description": "Blueprint illustrator — 2d/Blueprint Illustrator.",
       "year": "2024–2026",
-      "role": "Unity · Unreal · AI / ML · XR",
+      "role": "Lead Technical Developer",
       "cover": "/assets/2d/Blueprint%20Illustrator/vecteezy_isometric-animation-illustrating-industrial-logistics-and_76305360.mp4",
       "media": [
         {
@@ -579,7 +608,7 @@
       "summary": "Process explainer — 2d/explainer.",
       "description": "Process explainer — 2d/explainer.",
       "year": "2024–2026",
-      "role": "Unity · Unreal · AI / ML · XR",
+      "role": "Lead Technical Developer",
       "cover": "/assets/2d/explainer/Polyurethane%20Leak%20Seal%20Process.mp4",
       "media": [
         {
@@ -599,7 +628,7 @@
       "summary": "App animation — 3D/App Animation.",
       "description": "App animation — 3D/App Animation.",
       "year": "2024–2026",
-      "role": "Unity · Unreal · AI / ML · XR",
+      "role": "Lead Technical Developer",
       "cover": "/assets/3D/App%20Animation/1.mp4",
       "media": [
         {
@@ -619,7 +648,7 @@
       "summary": "Training video — 3D/training video.",
       "description": "Training video — 3D/training video.",
       "year": "2024–2026",
-      "role": "Unity · Unreal · AI / ML · XR",
+      "role": "Lead Technical Developer",
       "cover": "/assets/3D/training%20video/1.mp4",
       "media": [
         {
@@ -639,7 +668,7 @@
       "summary": "Website animation — 3D/website animation.",
       "description": "Website animation — 3D/website animation.",
       "year": "2024–2026",
-      "role": "Unity · Unreal · AI / ML · XR",
+      "role": "Lead Technical Developer",
       "cover": "/assets/3D/website%20animation/1.mp4",
       "media": [
         {
@@ -659,7 +688,7 @@
       "summary": "AI website animation — AI/Website animation.",
       "description": "AI website animation — AI/Website animation.",
       "year": "2024–2026",
-      "role": "Unity · Unreal · AI / ML · XR",
+      "role": "Lead Technical Developer",
       "cover": "/assets/AI/Website%20animation/2.mp4",
       "media": [
         {
@@ -683,7 +712,7 @@
       "summary": "Configurator — Configurator.",
       "description": "Configurator — Configurator.",
       "year": "2024–2026",
-      "role": "Unity · Unreal · AI / ML · XR",
+      "role": "Lead Technical Developer",
       "cover": "/assets/Configurator/1.mp4",
       "media": [
         {
@@ -707,7 +736,7 @@
       "summary": "Jon — Jon.",
       "description": "Jon — Jon.",
       "year": "2024–2026",
-      "role": "Unity · Unreal · AI / ML · XR",
+      "role": "Lead Technical Developer",
       "cover": "/assets/Jon/AI%20Obot%20Cards%20Animation%20-%20Without%20Text%20Animation%20(Without%20Preview).mp4",
       "media": [
         {
@@ -747,7 +776,7 @@
       "summary": "SaaS films — SaaS apple style video.",
       "description": "SaaS films — SaaS apple style video.",
       "year": "2024–2026",
-      "role": "Unity · Unreal · AI / ML · XR",
+      "role": "Lead Technical Developer",
       "cover": "/assets/SaaS%20apple%20style%20video/DraftSEO.mp4",
       "media": [
         {
@@ -771,7 +800,7 @@
       "summary": "Beauty — 3D/Product/Beauty.",
       "description": "Beauty — 3D/Product/Beauty.",
       "year": "2024–2026",
-      "role": "Unity · Unreal · AI / ML · XR",
+      "role": "Lead Technical Developer",
       "cover": "/assets/3D/Product/Beauty/1/1785495482874.jpg",
       "media": [
         {
@@ -803,7 +832,7 @@
       "summary": "Camera — 3D/Product/Camera.",
       "description": "Camera — 3D/Product/Camera.",
       "year": "2024–2026",
-      "role": "Unity · Unreal · AI / ML · XR",
+      "role": "Lead Technical Developer",
       "cover": "/assets/3D/Product/Camera/Panasonic%20LUMIX%20GH6/1.webp",
       "media": [
         {
@@ -851,7 +880,7 @@
       "summary": "Clothing — 3D/Product/Clothing.",
       "description": "Clothing — 3D/Product/Clothing.",
       "year": "2024–2026",
-      "role": "Unity · Unreal · AI / ML · XR",
+      "role": "Lead Technical Developer",
       "cover": "/assets/3D/Product/Clothing/Sweez/references/image1.jpeg",
       "media": [
         {
@@ -879,7 +908,7 @@
       "summary": "Coffe maker — 3D/Product/Coffe maker.",
       "description": "Coffe maker — 3D/Product/Coffe maker.",
       "year": "2024–2026",
-      "role": "Unity · Unreal · AI / ML · XR",
+      "role": "Lead Technical Developer",
       "cover": "/assets/3D/Product/Coffe%20maker/Coffe%20maker/4.jpg",
       "media": [
         {
@@ -899,7 +928,7 @@
       "summary": "Golf sumilator — 3D/Product/Golf sumilator.",
       "description": "Golf sumilator — 3D/Product/Golf sumilator.",
       "year": "2024–2026",
-      "role": "Unity · Unreal · AI / ML · XR",
+      "role": "Lead Technical Developer",
       "cover": "/assets/3D/Product/Golf%20sumilator/T2%20Sim%20Photos/T2%20Full%20Sim%20Both%20Hand.jpg",
       "media": [
         {
@@ -919,7 +948,7 @@
       "summary": "Health and wellness — 3D/Product/Health and wellness.",
       "description": "Health and wellness — 3D/Product/Health and wellness.",
       "year": "2024–2026",
-      "role": "Unity · Unreal · AI / ML · XR",
+      "role": "Lead Technical Developer",
       "cover": "/assets/3D/Product/Health%20and%20wellness/Shampoo%20%26%20disinfectant/Box%202.png",
       "media": [
         {
@@ -1003,7 +1032,7 @@
       "summary": "Iphone — 3D/Product/Iphone.",
       "description": "Iphone — 3D/Product/Iphone.",
       "year": "2024–2026",
-      "role": "Unity · Unreal · AI / ML · XR",
+      "role": "Lead Technical Developer",
       "cover": "/assets/3D/Product/Iphone/Untitled%20folder/5.jpg",
       "media": [
         {
@@ -1023,7 +1052,7 @@
       "summary": "Ring — 3D/Product/Ring.",
       "description": "Ring — 3D/Product/Ring.",
       "year": "2024–2026",
-      "role": "Unity · Unreal · AI / ML · XR",
+      "role": "Lead Technical Developer",
       "cover": "/assets/3D/Product/Ring/1/5.png",
       "media": [
         {
@@ -1043,7 +1072,7 @@
       "summary": "Packaging — 3D/Packaging.",
       "description": "Packaging — 3D/Packaging.",
       "year": "2024–2026",
-      "role": "Unity · Unreal · AI / ML · XR",
+      "role": "Lead Technical Developer",
       "cover": "/assets/3D/Packaging/Copy%20of%20Omega3Gummies_60_V1.png",
       "media": [
         {
@@ -1063,7 +1092,7 @@
       "summary": "Sports — Sports.",
       "description": "Sports — Sports.",
       "year": "2024–2026",
-      "role": "Unity · Unreal · AI / ML · XR",
+      "role": "Lead Technical Developer",
       "cover": "/assets/Sports/basket%20ball%20hoop/1.webp",
       "media": [
         {
@@ -1091,7 +1120,7 @@
       "summary": "CGI — 3D/CGI.",
       "description": "CGI — 3D/CGI.",
       "year": "2024–2026",
-      "role": "Unity · Unreal · AI / ML · XR",
+      "role": "Lead Technical Developer",
       "cover": "/assets/3D/CGI/3.mp4",
       "media": [
         {
@@ -1119,7 +1148,7 @@
       "summary": "Jets — 3D/jets.",
       "description": "Jets — 3D/jets.",
       "year": "2024–2026",
-      "role": "Unity · Unreal · AI / ML · XR",
+      "role": "Lead Technical Developer",
       "cover": "/assets/3D/jets/8.jpg",
       "media": [
         {
@@ -1139,7 +1168,7 @@
       "summary": "Lighting showcase — 3D/Lighting Showcase.",
       "description": "Lighting showcase — 3D/Lighting Showcase.",
       "year": "2024–2026",
-      "role": "Unity · Unreal · AI / ML · XR",
+      "role": "Lead Technical Developer",
       "cover": "/assets/3D/Lighting%20Showcase/1.jpg",
       "media": [
         {
@@ -1167,7 +1196,7 @@
       "summary": "Furniture — 3D/Furniture.",
       "description": "Furniture — 3D/Furniture.",
       "year": "2024–2026",
-      "role": "Unity · Unreal · AI / ML · XR",
+      "role": "Lead Technical Developer",
       "cover": "/assets/3D/Furniture/Appliances/lifestyle/1.jpg",
       "media": [
         {
@@ -1203,7 +1232,7 @@
       "summary": "Luxury bridal boutique — 3D/Luxury-Bridal-Boutique.",
       "description": "Luxury bridal boutique — 3D/Luxury-Bridal-Boutique.",
       "year": "2024–2026",
-      "role": "Unity · Unreal · AI / ML · XR",
+      "role": "Lead Technical Developer",
       "cover": "/assets/3D/Luxury-Bridal-Boutique/2.jpg",
       "media": [
         {
@@ -1223,7 +1252,7 @@
       "summary": "2D environments — 2d/environment.",
       "description": "2D environments — 2d/environment.",
       "year": "2024–2026",
-      "role": "Unity · Unreal · AI / ML · XR",
+      "role": "Lead Technical Developer",
       "cover": "/assets/2d/environment/Car%20Combat/2D-Car-Combat-Scene-2.png",
       "media": [
         {
@@ -1247,7 +1276,7 @@
       "summary": "Art pieces — 3D/art pieces.",
       "description": "Art pieces — 3D/art pieces.",
       "year": "2024–2026",
-      "role": "Unity · Unreal · AI / ML · XR",
+      "role": "Lead Technical Developer",
       "cover": "/assets/3D/art%20pieces/ballon%20(2).png",
       "media": [
         {
@@ -1271,7 +1300,7 @@
       "summary": "Sculpture — 3D/Sculpture.",
       "description": "Sculpture — 3D/Sculpture.",
       "year": "2024–2026",
-      "role": "Unity · Unreal · AI / ML · XR",
+      "role": "Lead Technical Developer",
       "cover": "/assets/3D/Sculpture/1.jpg",
       "media": [
         {
@@ -1291,7 +1320,7 @@
       "summary": "Weapon — 3D/Weapon.",
       "description": "Weapon — 3D/Weapon.",
       "year": "2024–2026",
-      "role": "Unity · Unreal · AI / ML · XR",
+      "role": "Lead Technical Developer",
       "cover": "/assets/3D/Weapon/Shotgun/Animated-FPS-American-Shotgun-Gun-Pack-Unreal-Engine-2-768x432.jpg",
       "media": [
         {
@@ -1311,7 +1340,7 @@
       "summary": "Interior + exterior — 3D/Exterior-Interior/Ex+In.",
       "description": "Interior + exterior — 3D/Exterior-Interior/Ex+In.",
       "year": "2024–2026",
-      "role": "Unity · Unreal · AI / ML · XR",
+      "role": "Lead Technical Developer",
       "cover": "/assets/3D/Exterior-Interior/Ex%2BIn/1/FRONT%202.png",
       "media": [
         {
@@ -1331,7 +1360,7 @@
       "summary": "Interior — 3D/Exterior-Interior/Interior.",
       "description": "Interior — 3D/Exterior-Interior/Interior.",
       "year": "2024–2026",
-      "role": "Unity · Unreal · AI / ML · XR",
+      "role": "Lead Technical Developer",
       "cover": "/assets/3D/Exterior-Interior/Interior/Interior-1/Apartment10.jpg",
       "media": [
         {
@@ -1363,7 +1392,7 @@
       "summary": "Game room — 3D/Exterior-Interior/Game room.",
       "description": "Game room — 3D/Exterior-Interior/Game room.",
       "year": "2024–2026",
-      "role": "Unity · Unreal · AI / ML · XR",
+      "role": "Lead Technical Developer",
       "cover": "/assets/3D/Exterior-Interior/Game%20room/Game%20room/streaming-room-gaming-setup-template-3d-model-ac9bc0a618.jpg",
       "media": [
         {
@@ -1403,7 +1432,7 @@
       "summary": "Exterior — 3D/Exterior-Interior/Exterior.",
       "description": "Exterior — 3D/Exterior-Interior/Exterior.",
       "year": "2024–2026",
-      "role": "Unity · Unreal · AI / ML · XR",
+      "role": "Lead Technical Developer",
       "cover": "/assets/3D/Exterior-Interior/Exterior/Exterior-2/10.jpg",
       "media": [
         {
@@ -1443,7 +1472,7 @@
       "summary": "Oil refinery vessel — 3D/Oil Refinery Vessel.",
       "description": "Oil refinery vessel — 3D/Oil Refinery Vessel.",
       "year": "2024–2026",
-      "role": "Unity · Unreal · AI / ML · XR",
+      "role": "Lead Technical Developer",
       "cover": "/assets/3D/Oil%20Refinery%20Vessel/3.jpg",
       "media": [
         {
@@ -1463,7 +1492,7 @@
       "summary": "Unity character — Untiy/character.",
       "description": "Unity character — Untiy/character.",
       "year": "2024–2026",
-      "role": "Unity · Unreal · AI / ML · XR",
+      "role": "Sole Unity & C# Engineer",
       "cover": "/assets/Untiy/character/character.webm",
       "media": [
         {
@@ -1499,7 +1528,7 @@
       "summary": "Nature — Untiy/Nature.",
       "description": "Nature — Untiy/Nature.",
       "year": "2024–2026",
-      "role": "Unity · Unreal · AI / ML · XR",
+      "role": "Sole Unity & C# Engineer",
       "cover": "/assets/Untiy/Nature/1/Summer-Forest-3-768x432.webp",
       "media": [
         {
@@ -1531,7 +1560,7 @@
       "summary": "Unity environment — Untiy/Unity environment.",
       "description": "Unity environment — Untiy/Unity environment.",
       "year": "2024–2026",
-      "role": "Unity · Unreal · AI / ML · XR",
+      "role": "Sole Unity & C# Engineer",
       "cover": "/assets/Untiy/Unity%20environment/Moon/Moon1.webp",
       "media": [
         {
@@ -1579,7 +1608,7 @@
       "summary": "Unity game — Untiy/Unity Game.",
       "description": "Unity game — Untiy/Unity Game.",
       "year": "2024–2026",
-      "role": "Unity · Unreal · AI / ML · XR",
+      "role": "Sole Unity & C# Engineer",
       "cover": "/assets/Untiy/Unity%20Game/CrackMatch.mp4",
       "media": [
         {
@@ -1603,7 +1632,7 @@
       "summary": "Viva Play — Untiy/Viva Play.",
       "description": "Viva Play — Untiy/Viva Play.",
       "year": "2024–2026",
-      "role": "Unity · Unreal · AI / ML · XR",
+      "role": "Sole Unity & C# Engineer",
       "cover": "/assets/Untiy/Viva%20Play/72df27e4-0d5d-4ffc-84d8-168b439db605.png",
       "media": [
         {
@@ -1635,7 +1664,7 @@
       "summary": "Castle interior — Unreal/enviornment/Castle interior.",
       "description": "Castle interior — Unreal/enviornment/Castle interior.",
       "year": "2024–2026",
-      "role": "Unity · Unreal · AI / ML · XR",
+      "role": "Sole Unreal & C++ Engineer",
       "cover": "/assets/Unreal/enviornment/Castle%20interior/Copy%20of%20Stylized-Fantasy-Castle-Environment-Unreal-Engine-16.jpg",
       "media": [
         {
@@ -1667,7 +1696,7 @@
       "summary": "Fantasy castle — Unreal/enviornment/Fantasy Castle Environment.",
       "description": "Fantasy castle — Unreal/enviornment/Fantasy Castle Environment.",
       "year": "2024–2026",
-      "role": "Unity · Unreal · AI / ML · XR",
+      "role": "Sole Unreal & C++ Engineer",
       "cover": "/assets/Unreal/enviornment/Fantasy%20Castle%20Environment/12.jpg",
       "media": [
         {
@@ -1711,7 +1740,7 @@
       "summary": "Michaela environment — Unreal/enviornment/Michaela Enviornment.",
       "description": "Michaela environment — Unreal/enviornment/Michaela Enviornment.",
       "year": "2024–2026",
-      "role": "Unity · Unreal · AI / ML · XR",
+      "role": "Sole Unreal & C++ Engineer",
       "cover": "/assets/Unreal/enviornment/Michaela%20Enviornment/house/image%20(4).png",
       "media": [
         {
@@ -1731,7 +1760,7 @@
       "summary": "Unreal Engine RTS prototype — Mayram. Gameplay capture plus in-engine screenshots.",
       "description": "Unreal Engine RTS prototype — Mayram. Gameplay capture plus in-engine screenshots.",
       "year": "2024–2026",
-      "role": "Unity · Unreal · AI / ML · XR",
+      "role": "Sole Unreal & C++ Engineer",
       "cover": "/assets/Unreal/RTS_Mayram/Screenshot%202026-10-19%20134609.png",
       "media": [
         {
@@ -1842,11 +1871,12 @@
     }
   ],
   "home": {
-    "eyebrow": "Saad ur Rehman / Unity · Unreal · AI / ML · XR",
-    "headline": "Real-time software. Intelligent systems.",
-    "description": "I build Unity and Unreal experiences, AI and computer-vision features, and XR products—helping teams ship interactive software that feels sharp in-engine and smart in production.",
+    "eyebrow": "Saad ur Rehman / Real-Time Simulation · Physical AI · Unreal Engine 5 · XR",
+    "headline": "Real-time simulation. Intelligent physical systems.",
+    "description": "I architect Unreal Engine 5 (C++) simulations, synthetic computer-vision pipelines, and production XR/3D applications—bridging real-time physics with autonomous AI systems.",
     "heroMedia": "/assets/Untiy/Unity%20Game/Movie_002.mp4",
     "featuredSlugs": [
+      "ue5-lidar-robotics-telemetry",
       "unity-unity-game",
       "unreal-fantasy-castle",
       "unreal-rts-mayram",
@@ -1858,5 +1888,5 @@
     "headline": "selected projects.",
     "introduction": "Browse by category. Each project holds its own description, links, and media."
   },
-  "updatedAt": "2026-12-28T11:41:05.478Z"
+  "updatedAt": "2026-12-28T12:38:27.350Z"
 }

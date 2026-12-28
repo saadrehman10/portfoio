@@ -22,8 +22,9 @@ export default async function ReviewsPage() {
           <p className="kicker">client feedback</p>
           <h1>trusted on real builds.</h1>
           <p>
-            Written Upwork feedback from contracts spanning Unity, Unreal, interactive 3D, and related
-            delivery. Quotes are transcribed from studio records; rating-only contracts are omitted here.
+            Production feedback from commercial 3D, WebAR, and Unity/Unreal builds delivered as Lead
+            Technical Developer via studio and agency partnerships. Quotes are transcribed from studio
+            records; rating-only contracts are omitted here.
           </p>
         </div>
       </section>

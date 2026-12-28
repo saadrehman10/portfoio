@@ -15,6 +15,8 @@ export type FeaturedProjectPlacement = {
   headline: string;
   body: string;
   cta: string;
+  href?: string;
+  role?: string;
   /** Optional media override (path under /assets/…). */
   mediaSrc: string;
 };
@@ -175,10 +177,10 @@ export function buildDefaultPages(): PagesStore {
     about: {
       eyebrow: "about",
       name: "Saad ur Rehman",
-      headline: "Game Developer · AR & VR · AI / Computer Vision",
+      headline: "Real-Time Simulation · Physical AI · XR",
       location: "Karachi, Pakistan",
       intro:
-        "I build immersive 2D/3D applications and simulations in Unity and Unreal Engine 5, and I develop computer-vision models that power real product features—not just demos.",
+        "I architect Unreal Engine 5 (C++) simulations, synthetic computer-vision pipelines, and production XR/3D applications, with 1.5+ years of commercial delivery from Karachi and remote teams.",
       objective:
         "AR/VR and game developer experienced in building immersive applications and simulations using Unity (AR Foundation, OpenXR) and Unreal Engine 5. Also experienced in developing and training AI models for computer vision—especially CNNs—including dataset preparation, model optimization, and evaluation for image classification and visual recognition.",
       skillGroups: [
@@ -244,41 +246,34 @@ export function buildDefaultPages(): PagesStore {
       eyebrow: "services",
       headline: "what you can hire me for.",
       intro:
-        "Outcome-first offerings for teams shipping games, XR products, intelligent vision features, and real-time 3D experiences.",
+        "Simulation, synthetic vision, enterprise XR, and engine tooling for teams shipping physical AI and real-time 3D systems.",
       offers: [
         {
-          title: "Unity development",
+          title: "Real-Time Simulation & Digital Twins",
           detail:
-            "2D/3D games, tools, UI, and interactive apps in Unity—built with C#, clear architecture, and mobile-ready performance.",
-          tools: "Unity 3D · C# · Physics · UI · Mobile builds",
+            "Physics-accurate environments, sensor simulation (LiDAR/RGB-D), and real-time C++ telemetry built in Unreal Engine 5 and Unity for robotics, industrial, and spatial training.",
+          tools: "Unreal Engine 5 · Unity · C++ · LiDAR / RGB-D · Telemetry",
           enabled: true,
         },
         {
-          title: "Unreal Engine",
+          title: "Synthetic Data & Computer Vision",
           detail:
-            "UE5 environments, cinematic lighting, Blueprint systems, and interactive experiences ready for in-engine review.",
-          tools: "Unreal Engine 5 · Blueprints · Real-time lighting · Level streaming",
+            "Automated dataset generation pipelines (bounding boxes, depth maps, semantic segmentation) and ML/vision model integration wired into real-time 3D engines.",
+          tools: "Synthetic data · Segmentation · Depth maps · Python · CV models",
           enabled: true,
         },
         {
-          title: "AI / ML / computer vision",
+          title: "Enterprise XR & Interactive 3D",
           detail:
-            "CNN pipelines for classification and recognition—dataset prep, training, evaluation, and integration into real apps.",
-          tools: "PyTorch · TensorFlow/Keras · OpenCV · YOLO · ONNX",
+            "Production WebAR pipelines, interactive 3D product configurators, and spatial VR/MR applications engineered for strict frame budgets and cross-platform delivery.",
+          tools: "WebAR · VR / MR · Configurators · Frame budgets",
           enabled: true,
         },
         {
-          title: "XR — AR / VR",
+          title: "Engine Tooling & C++ Architecture",
           detail:
-            "Marker-based and markerless AR, geospatial anchors, and VR simulations for Quest and Vive with solid interaction loops.",
-          tools: "AR Foundation · Vuforia · OpenXR · XR Toolkit · Meta Quest",
-          enabled: true,
-        },
-        {
-          title: "3D visualization",
-          detail:
-            "Interactive walkthroughs, 360° tours, and spatial product storytelling that support games, real estate, and demos.",
-          tools: "Real-time rendering · Lighting · 3D UI · Spatial audio",
+            "Custom editor workflows, automated asset/LOD optimization pipelines, and low-latency networking/API bridges connecting 3D engines to Python AI backends.",
+          tools: "Editor tooling · LOD pipelines · C++ · Python bridges",
           enabled: true,
         },
       ],
@@ -354,10 +349,10 @@ export function buildDefaultPages(): PagesStore {
 export function buildDefaultHomepage(): HomepageStore {
   return {
     hero: {
-      eyebrow: "Saad ur Rehman / Unity · Unreal · AI / ML · XR",
-      headline: "Real-time software. Intelligent systems.",
+      eyebrow: "Saad ur Rehman / Real-Time Simulation · Physical AI · Unreal Engine 5 · XR",
+      headline: "Real-time simulation. Intelligent physical systems.",
       description:
-        "I build Unity and Unreal experiences, AI and computer-vision features, and XR products—helping teams ship interactive software that feels sharp in-engine and smart in production.",
+        "I architect Unreal Engine 5 (C++) simulations, synthetic computer-vision pipelines, and production XR/3D applications—bridging real-time physics with autonomous AI systems.",
       primaryCtaLabel: "Explore My Work",
       primaryCtaHref: "#selected-work",
       secondaryCtaLabel: "Contact me",
@@ -372,9 +367,9 @@ export function buildDefaultHomepage(): HomepageStore {
     })),
     expertise: {
       eyebrow: "What I Build / 02",
-      title: "Engines, intelligence, and space.",
+      title: "Simulation, perception, and spatial systems.",
       description:
-        "From Unity systems to Unreal worlds, from vision models to XR prototypes—I connect technical depth with experiences people can actually use.",
+        "Real-time simulation, synthetic vision data, enterprise XR, and engine tooling—built so teams can train, test, and ship physical AI systems.",
       items: expertiseItems.map((item) => ({ ...item, enabled: true })),
     },
     process: {
@@ -388,18 +383,18 @@ export function buildDefaultHomepage(): HomepageStore {
       eyebrow: "Client Trust / 04",
       title: "Reliable delivery. Clear communication.",
       description:
-        "Clients hire me for focused execution—honest scoping, steady updates, and builds that survive review with their stakeholders.",
+        "Production feedback from commercial 3D, WebAR, and Unity/Unreal builds delivered as Lead Technical Developer via studio & agency partnerships.",
       support: "Feedback from real client projects.",
       enabled: true,
       reviewIds: ["r22", "r24", "r03", "r08", "r01", "r20", "r12", "r18"],
     },
     about: {
       eyebrow: "Behind the Work / 06",
-      title: "One partner for engines and intelligence.",
+      title: "Simulation, perception, and production systems.",
       paragraph1:
-        "I'm Saad ur Rehman—a Unity and Unreal developer working across real-time interactive software, AI/ML and computer vision, 3D pipelines, and XR.",
+        "I'm Saad ur Rehman—based in Karachi, with 1.5+ years of commercial production experience delivering Unreal Engine 5 (C++), Unity (C#), XR, and ML/computer-vision work for local and remote teams.",
       paragraph2:
-        "I like problems that need both systems thinking and visual judgment: shippable gameplay, spatial UX, and AI features that earn their place in the product.",
+        "My focus is Sim-to-Real simulation, synthetic data, and scalable real-time systems that connect physics, perception, and interactive 3D.",
       ctaLabel: "More About Me",
       ctaHref: "/about",
     },
@@ -421,12 +416,12 @@ export function buildDefaultGlobal(): GlobalSiteSettings {
   const themePreset = DEFAULT_THEME_PRESET;
   return {
     upworkUrl: UPWORK_PROFILE_URL,
-    footerLabel: "Saad ur Rehman / Real-time & AI Developer",
+    footerLabel: "Saad ur Rehman / Real-Time Simulation & Physical AI",
     footerHeadline: "Build what users can run.",
     footerDescription:
-      "Unity, Unreal, AI/ML, computer vision, 3D, and XR—interactive software and intelligent systems made for production, not just demos.",
+      "Unreal Engine 5 simulation, synthetic computer vision, robotics telemetry, and enterprise XR—real-time systems made for production, not just demos.",
     footerTagline: "Engineered for play. Tuned for clarity.",
-    siteTitle: "Saad ur Rehman | Unity · Unreal · AI / ML · XR",
+    siteTitle: "Saad ur Rehman | Real-Time Simulation · Physical AI · XR",
     themePreset,
     themeColors: { ...getPreset(themePreset).colors },
   };

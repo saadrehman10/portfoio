@@ -203,6 +203,7 @@ export function WorkGallery({
                           <Link href={`/work/${lead.slug}`} className="work-lead-copy">
                             <p className="kicker">Featured</p>
                             <h3>{lead.title}</h3>
+                            {lead.role ? <p className="project-role-badge">{lead.role}</p> : null}
                             {clientCredits[lead.slug] && (
                               <p className="meta">{clientCredits[lead.slug]}</p>
                             )}
@@ -218,6 +219,7 @@ export function WorkGallery({
                           <div className="work-lead-copy">
                             <p className="kicker">Featured</p>
                             <h3>{lead.title}</h3>
+                            {lead.role ? <p className="project-role-badge">{lead.role}</p> : null}
                             {clientCredits[lead.slug] && (
                               <p className="meta">{clientCredits[lead.slug]}</p>
                             )}
@@ -232,6 +234,7 @@ export function WorkGallery({
                         const body = (
                           <>
                             <h3>{project.title}</h3>
+                            {project.role ? <p className="project-role-badge">{project.role}</p> : null}
                             {clientCredits[project.slug] && (
                               <p className="meta">{clientCredits[project.slug]}</p>
                             )}

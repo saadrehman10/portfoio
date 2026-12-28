@@ -13,6 +13,23 @@ export type FeaturedChapter = FeaturedChapterCopy & {
   mediaSrc?: string;
 };
 
+function ChapterCta({ chapter }: { chapter: FeaturedChapter }) {
+  const href = chapter.href || `/work/${chapter.slug}`;
+  const external = /^https?:\/\//i.test(href);
+  if (external) {
+    return (
+      <a className="pill solid" href={href} target="_blank" rel="noopener noreferrer">
+        {chapter.cta}
+      </a>
+    );
+  }
+  return (
+    <Link className="pill solid" href={href}>
+      {chapter.cta}
+    </Link>
+  );
+}
+
 function ChapterCopy({
   chapter,
   index,
@@ -32,11 +49,10 @@ function ChapterCopy({
         {pad} / {totalPad}
       </p>
       <p className="home-featured-client">{chapter.clientLabel}</p>
+      {chapter.role ? <p className="project-role-badge">{chapter.role}</p> : null}
       <h3 className="home-featured-headline">{chapter.headline}</h3>
       <p className="home-featured-body">{chapter.body}</p>
-      <Link className="pill solid" href={`/work/${chapter.slug}`}>
-        {chapter.cta}
-      </Link>
+      <ChapterCta chapter={chapter} />
     </div>
   );
 }
@@ -162,12 +178,12 @@ export function FeaturedWorkStage({ chapters }: { chapters: FeaturedChapter[] })
   return (
     <section className="home-section home-featured" id="selected-work" aria-labelledby="selected-work-title">
       <div className="home-wrap home-section-intro">
-        <p className="home-eyebrow">Selected Work / 01 · Engines &amp; Intelligence</p>
+        <p className="home-eyebrow">Selected Work / 01 · Simulation &amp; Production Builds</p>
         <h2 id="selected-work-title" className="manifesto home-section-title">
           Builds you can open and run.
         </h2>
         <p className="home-section-sub">
-          A closer look at Unity, Unreal, AI, and XR work where systems, space, and intelligence meet.
+          Featured R&amp;D plus commercial Unity, Unreal, and 3D builds, each marked with the technical role I owned.
         </p>
       </div>
 

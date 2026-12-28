@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { UpworkHireLink } from "@/components/UpworkHireLink";
 import type { HomepageStore } from "@/lib/cms/homepage-defaults";
+import { GITHUB_PROFILE_URL, LINKEDIN_PROFILE_URL } from "@/lib/site-links";
 import { HomeMedia } from "./HomeMedia";
 
 export function HomeHero({
@@ -47,6 +48,12 @@ export function HomeHero({
               {content.secondaryCtaLabel}
             </Link>
           )}
+          <a className="pill ghost-light" href={GITHUB_PROFILE_URL} target="_blank" rel="noopener noreferrer">
+            GitHub
+          </a>
+          <a className="pill ghost-light" href={LINKEDIN_PROFILE_URL} target="_blank" rel="noopener noreferrer">
+            LinkedIn
+          </a>
         </div>
       </div>
 

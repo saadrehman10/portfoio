@@ -10,7 +10,7 @@ export function FinalCta({ content }: { content: HomepageStore["finalCta"] }) {
       <div className="home-final-inner">
         <p className="home-eyebrow home-eyebrow-light">{content.eyebrow}</p>
         <h2 id="final-cta-title" className="home-final-title">
-          {content.title.includes("real") ? (
+          {/real\.$/i.test(content.title.trim()) ? (
             <>
               {content.title.replace(/real\.?$/i, "").trim()} <span>real.</span>
             </>

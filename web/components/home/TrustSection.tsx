@@ -36,8 +36,10 @@ export function TrustSection({
 
       <div className="home-wrap home-trust-footer">
         <p className="home-trust-disclaimer">
-          Quotes are transcribed from Upwork contract feedback provided in studio records. No public
-          review permalink is claimed. Ratings-only contracts are excluded from this carousel.
+          Note: Commercial projects and client feedback shown above were delivered through partner
+          agency contracts (where my partner managed client acquisition/Upwork accounts and I served
+          as Lead Technical Developer executing 100% of the 3D, engine, and technical deliverables).
+          Source code for client builds remains under NDA.
         </p>
         <p style={{ marginTop: 18 }}>
           <Link className="pill" href="/reviews">

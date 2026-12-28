@@ -75,10 +75,10 @@ const DEFAULT_CATEGORIES: PortfolioCategory[] = [
 ];
 
 const DEFAULT_HOME: PortfolioHome = {
-  eyebrow: "Saad ur Rehman / Unity · Unreal · AI / ML · XR",
-  headline: "Real-time software. Intelligent systems.",
+  eyebrow: "Saad ur Rehman / Real-Time Simulation · Physical AI · Unreal Engine 5 · XR",
+  headline: "Real-time simulation. Intelligent physical systems.",
   description:
-    "I build Unity and Unreal experiences, AI and computer-vision features, and XR products—helping teams ship interactive software that feels sharp in-engine and smart in production.",
+    "I architect Unreal Engine 5 (C++) simulations, synthetic computer-vision pipelines, and production XR/3D applications—bridging real-time physics with autonomous AI systems.",
   heroMedia: "/assets/Untiy/Unity%20Game/Movie_002.mp4",
   featuredSlugs: [],
 };
@@ -141,7 +141,7 @@ export function buildSeedPortfolio(): PortfolioStore {
       summary: item.summary,
       description: item.summary,
       year: "2024–2026",
-      role: "Unity · Unreal · AI / ML · XR",
+      role: "Lead Technical Developer",
       cover: item.cover || media[0]?.src || "",
       media,
       links: [],

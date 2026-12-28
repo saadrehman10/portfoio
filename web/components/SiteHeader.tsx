@@ -2,6 +2,7 @@
 
 import { usePathname } from "next/navigation";
 import Link from "next/link";
+import { GITHUB_PROFILE_URL, LINKEDIN_PROFILE_URL } from "@/lib/site-links";
 
 const links = [
   { href: "/work", label: "work" },
@@ -28,6 +29,12 @@ export function SiteHeader() {
             </Link>
           );
         })}
+        <a className="pill" href={GITHUB_PROFILE_URL} target="_blank" rel="noopener noreferrer">
+          GitHub
+        </a>
+        <a className="pill" href={LINKEDIN_PROFILE_URL} target="_blank" rel="noopener noreferrer">
+          LinkedIn
+        </a>
         <Link className="pill solid" href="/contact">
           get in touch
         </Link>

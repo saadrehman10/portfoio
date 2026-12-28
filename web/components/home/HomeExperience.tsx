@@ -34,6 +34,8 @@ export function HomeExperience({
       headline: copy.headline,
       body: copy.body,
       cta: copy.cta,
+      href: copy.href,
+      role: copy.role || project.role,
       mediaSrc: copy.mediaSrc || undefined,
       project,
     });

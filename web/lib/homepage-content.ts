@@ -6,6 +6,8 @@ export type FeaturedChapterCopy = {
   headline: string;
   body: string;
   cta: string;
+  href?: string;
+  role?: string;
 };
 
 export const featuredChaptersCopy: FeaturedChapterCopy[] = [
@@ -34,36 +36,36 @@ export const featuredChaptersCopy: FeaturedChapterCopy[] = [
 
 export const expertiseItems = [
   {
-    id: "unity",
+    id: "simulation",
     index: "01",
-    title: "Unity Development",
-    body: "Gameplay systems, tools, environments, and interactive apps in Unity—shipped with clean architecture and production-minded performance.",
-    href: "/work#unity",
-    mediaSlug: "unity-unity-game",
-  },
-  {
-    id: "unreal",
-    index: "02",
-    title: "Unreal Engine",
-    body: "Real-time environments, cinematic lighting, and interactive Unreal experiences built for immersion, fidelity, and frame budget.",
+    title: "Real-Time Simulation & Digital Twins",
+    body: "Physics-accurate environments, sensor simulation (LiDAR/RGB-D), and real-time C++ telemetry built in Unreal Engine 5 and Unity for robotics, industrial, and spatial training.",
     href: "/work#unreal",
-    mediaSlug: "unreal-fantasy-castle",
+    mediaSlug: "unreal-rts-mayram",
   },
   {
-    id: "ai",
-    index: "03",
-    title: "AI / ML / Computer Vision",
-    body: "Intelligent pipelines that see, classify, and generate—computer vision, model-assisted workflows, and AI features wired into real products.",
+    id: "vision",
+    index: "02",
+    title: "Synthetic Data & Computer Vision",
+    body: "Automated dataset generation pipelines (bounding boxes, depth maps, semantic segmentation) and ML/vision model integration wired into real-time 3D engines.",
     href: "/work#ai",
     mediaSlug: "product-animation-ai-product",
   },
   {
     id: "xr",
-    index: "04",
-    title: "XR · AR · VR",
-    body: "Spatial experiences for headsets and phones—AR overlays, VR presence, and XR prototypes that feel natural in three dimensions.",
+    index: "03",
+    title: "Enterprise XR & Interactive 3D",
+    body: "Production WebAR pipelines, interactive 3D product configurators, and spatial VR/MR applications engineered for strict frame budgets and cross-platform delivery.",
     href: "/work#xr",
     mediaSlug: "explainer-app-animation",
+  },
+  {
+    id: "tooling",
+    index: "04",
+    title: "Engine Tooling & C++ Architecture",
+    body: "Custom editor workflows, automated asset/LOD optimization pipelines, and low-latency networking/API bridges connecting 3D engines to Python AI backends.",
+    href: "/work#unity",
+    mediaSlug: "unity-unity-game",
   },
 ] as const;
 
