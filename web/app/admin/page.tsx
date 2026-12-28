@@ -9,7 +9,7 @@ export const metadata = { title: "Admin | Saad" };
 
 export default async function AdminLoginPage() {
   if (await isAdminSession()) {
-    redirect("/admin/media");
+    redirect("/admin/categories");
   }
 
   return (

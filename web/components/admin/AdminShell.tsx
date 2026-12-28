@@ -4,9 +4,8 @@ import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
 
 const tabs = [
-  { href: "/admin/media", label: "Media", match: ["/admin/media"] },
+  { href: "/admin/categories", label: "Categories", match: ["/admin/categories"] },
   { href: "/admin/projects", label: "Projects", match: ["/admin/projects"] },
-  { href: "/admin/configuration", label: "Work page", match: ["/admin/configuration"] },
   { href: "/admin/homepage", label: "Homepage", match: ["/admin/homepage"] },
 ];
 
@@ -14,13 +13,7 @@ function isActive(pathname: string, match: string[]) {
   return match.some((prefix) => pathname === prefix || pathname.startsWith(`${prefix}/`));
 }
 
-export function AdminShell({
-  children,
-  hasDraft = false,
-}: {
-  children: React.ReactNode;
-  hasDraft?: boolean;
-}) {
+export function AdminShell({ children }: { children: React.ReactNode; hasDraft?: boolean }) {
   const pathname = usePathname();
   const router = useRouter();
 
@@ -35,9 +28,7 @@ export function AdminShell({
       <header className="admin-topbar">
         <div className="admin-topbar-brand">
           <p className="admin-brand">Saad Portfolio Admin</p>
-          <p className={`admin-status-pill ${hasDraft ? "is-draft" : "is-live"}`}>
-            {hasDraft ? "Unpublished draft" : "All changes published"}
-          </p>
+          <p className="admin-status-pill is-live">Categories · Projects · Homepage</p>
         </div>
         <div className="admin-topbar-actions">
           <a className="pill ghost-light" href="/" target="_blank" rel="noopener noreferrer">

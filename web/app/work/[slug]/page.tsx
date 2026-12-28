@@ -1,23 +1,11 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import {
-  CaseStudyLinks,
-  CaseStudyStory,
-  RelatedProjects,
-} from "@/components/CaseStudySections";
-import { ProjectClientBlock } from "@/components/ProjectClientBlock";
+import { RelatedProjects } from "@/components/CaseStudySections";
 import { ProjectDetailView } from "@/components/ProjectDetailView";
-import { ProjectReviews } from "@/components/ProjectReviews";
-import { categoryGroupFor, categoryLabel } from "@/lib/content";
-import { getProjectClientInfo } from "@/lib/project-client-details";
-import {
-  getPublishedProject,
-  getPublishedProjects,
-  getProjectPageReviews,
-} from "@/lib/published-projects";
+import { categoryLabel } from "@/lib/content";
+import { getPublishedProject, getPublishedProjects } from "@/lib/published-projects";
 import { projectsByCategoryList } from "@/lib/project-ordering";
-import { enrichProjectFromSource } from "@/lib/work-source-enrichment";
-import { readSiteConfig } from "@/lib/site-config";
+import { readPortfolio } from "@/lib/portfolio";
 
 export const instant = false;
 
@@ -34,45 +22,23 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 
 export default async function ProjectPage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
-  const [project, allProjects, config] = await Promise.all([
+  const [project, allProjects, catalog] = await Promise.all([
     getPublishedProject(slug),
     getPublishedProjects(),
-    readSiteConfig(),
+    readPortfolio(),
   ]);
   if (!project) notFound();
 
-  const sectionLabel = categoryLabel(project.category);
-  const group = categoryGroupFor(project.category);
-  const clientInfo = getProjectClientInfo(slug);
-  const { reviews, ratingOnly } = await getProjectPageReviews(slug);
-  const sourceEnrichment = enrichProjectFromSource(slug);
-  const { readProjectOverrides } = await import("@/lib/project-overrides");
-  const { overrides } = await readProjectOverrides();
-  const pageOverride = overrides[slug];
-  const enrichment = {
-    sourceIds: sourceEnrichment?.sourceIds ?? [],
-    cardExcerpt: sourceEnrichment?.cardExcerpt,
-    overview: pageOverride?.pageOverview?.trim() || sourceEnrichment?.overview,
-    storyBlocks:
-      pageOverride?.storyBlocks?.length
-        ? pageOverride.storyBlocks
-        : sourceEnrichment?.storyBlocks ?? [],
-    externalLinks: sourceEnrichment?.externalLinks ?? {},
-    reviewIds: sourceEnrichment?.reviewIds ?? [],
-  };
-  const summary =
-    pageOverride?.pageOverview?.trim() ||
-    project.summary?.trim() ||
-    enrichment.cardExcerpt ||
-    enrichment.overview ||
-    "";
-  const displayTitle = pageOverride?.pageHeadline?.trim() || project.title;
-  const hireLabel = pageOverride?.ctaLabel?.trim() || "Contact me";
+  const sectionLabel = project.categoryLabel || categoryLabel(project.category);
   const related = projectsByCategoryList(
     allProjects,
     project.category,
-    config.workPage.projectOrder[project.category],
+    catalog.projects
+      .filter((item) => item.categoryId === project.category)
+      .sort((a, b) => a.order - b.order)
+      .map((item) => item.slug),
   );
+  const description = project.description?.trim() || project.summary;
 
   return (
     <main>
@@ -81,12 +47,6 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
           <nav className="case-study-breadcrumb" aria-label="Breadcrumb">
             <Link href="/work">Work</Link>
             <span aria-hidden>/</span>
-            {group && (
-              <>
-                <Link href={`/work#${group.id}`}>{group.label}</Link>
-                <span aria-hidden>/</span>
-              </>
-            )}
             <Link href={`/work#${project.category}`}>{sectionLabel}</Link>
             <span aria-hidden>/</span>
             <span>{project.title}</span>
@@ -97,23 +57,29 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
           project={project}
           sidebar={
             <div className="project-copy">
-              <p className="kicker">
-                {group?.label ?? "Work"} / {sectionLabel}
-              </p>
-              <h1 style={{ fontSize: "clamp(36px, 5.5vw, 64px)", marginTop: 12 }}>{displayTitle}</h1>
-              <p style={{ marginTop: 16 }}>{summary}</p>
-              <p className="meta">MY ROLE · {project.role}</p>
-              <div className="chips">
-                {project.services.map((service) => (
-                  <span key={service} className="chip">
-                    {service}
-                  </span>
-                ))}
-              </div>
-              <CaseStudyLinks enrichment={enrichment} />
+              <p className="kicker">{sectionLabel}</p>
+              <h1 style={{ fontSize: "clamp(36px, 5.5vw, 64px)", marginTop: 12 }}>{project.title}</h1>
+              <p style={{ marginTop: 16 }}>{project.summary}</p>
+              {project.role ? <p className="meta">MY ROLE · {project.role}</p> : null}
+              {project.year ? <p className="meta">{project.year}</p> : null}
+              {project.links?.length ? (
+                <div className="hero-actions" style={{ justifyContent: "flex-start", marginTop: 16 }}>
+                  {project.links.map((link) => (
+                    <a
+                      key={`${link.label}-${link.href}`}
+                      className="pill"
+                      href={link.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      {link.label}
+                    </a>
+                  ))}
+                </div>
+              ) : null}
               <div className="hero-actions" style={{ justifyContent: "flex-start" }}>
                 <Link className="pill solid" href="/contact">
-                  {hireLabel}
+                  Contact me
                 </Link>
                 <Link className="pill" href={`/work#${project.category}`}>
                   Back to {sectionLabel}
@@ -125,24 +91,14 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
         />
       </section>
 
-      <CaseStudyStory enrichment={enrichment} />
-
-      {clientInfo && (
+      {description ? (
         <section className="section paper">
-          <div className="wrap wrap-wide">
-            <ProjectClientBlock info={clientInfo} />
+          <div className="wrap wrap-wide case-study-story">
+            <p className="kicker">ABOUT THIS PROJECT</p>
+            <p className="case-study-overview">{description}</p>
           </div>
         </section>
-      )}
-
-      {(reviews.length > 0 || ratingOnly.length > 0) && (
-        <section className="section cream">
-          <div className="wrap wrap-wide">
-            <p className="kicker">WORDS FROM THE CLIENT</p>
-            <ProjectReviews reviews={reviews} ratingOnly={ratingOnly} />
-          </div>
-        </section>
-      )}
+      ) : null}
 
       <RelatedProjects current={project} related={related} />
 
@@ -152,7 +108,7 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
             Building something in this stack?
           </h2>
           <p style={{ maxWidth: 520, margin: "12px auto 24px" }}>
-            Unity, Unreal, AI/ML, 3D, or XR — let&apos;s scope a build you can run.
+            Share the brief and we can scope the next milestone.
           </p>
           <Link className="pill solid" href="/contact">
             Contact me

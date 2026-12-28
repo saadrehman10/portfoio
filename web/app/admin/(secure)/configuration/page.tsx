@@ -1,19 +1,5 @@
-import { SiteConfigManager } from "@/components/admin/SiteConfigManager";
-import { getAdminProjectRows } from "@/lib/published-projects";
-import { readEditableSiteConfig } from "@/lib/site-config";
+import { redirect } from "next/navigation";
 
-export const instant = false;
-
-export const metadata = { title: "Work page | Admin" };
-
-export default async function AdminConfigurationPage() {
-  const [{ config }, rows] = await Promise.all([readEditableSiteConfig(), getAdminProjectRows()]);
-  const projects = rows.map((row) => ({
-    slug: row.slug,
-    title: row.title,
-    category: row.category,
-    active: row.active,
-  }));
-
-  return <SiteConfigManager initialConfig={config} projects={projects} />;
+export default function AdminConfigurationRedirect() {
+  redirect("/admin/categories");
 }

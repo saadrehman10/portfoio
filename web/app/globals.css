@@ -1686,7 +1686,7 @@ img {
   min-width: 0;
 }
 
-.admin-form-stack input:not([type="checkbox"]):not([type="radio"]),
+.admin-form-stack input:not([type="checkbox"]):not([type="radio"]):not([type="file"]),
 .admin-form-stack textarea,
 .admin-form-stack select,
 .admin-media-toolbar select,
@@ -3282,6 +3282,18 @@ a.work-lead-copy {
   background: var(--paper);
   overflow: hidden;
   min-width: 0;
+  padding: 18px;
+}
+
+.admin-media-card img,
+.admin-media-card video,
+.admin-media-thumb img,
+.admin-media-thumb video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  background: #0b0d11;
 }
 
 .admin-project-card.is-hidden {
@@ -3518,6 +3530,298 @@ a.work-lead-copy {
 .media-lightbox img,
 .media-lightbox video {
   object-fit: contain;
+}
+
+.admin-media-section {
+  display: grid;
+  gap: 16px;
+}
+
+.admin-media-section-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 12px;
+}
+
+.admin-media-section h2,
+.admin-library h3 {
+  margin: 0;
+}
+
+.admin-media-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 14px;
+  align-items: stretch;
+}
+
+.admin-media-card {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--paper);
+}
+
+.admin-media-card.is-cover {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--accent) 45%, transparent);
+}
+
+.admin-media-thumb {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 132px;
+  min-height: 132px;
+  overflow: hidden;
+  background: #0b0d11;
+  flex: 0 0 132px;
+}
+
+.admin-media-fallback {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  height: 100%;
+  padding: 12px;
+  color: var(--text-secondary);
+  font-size: 13px;
+  text-align: center;
+}
+
+.admin-media-cover-badge {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  padding: 3px 8px;
+  border-radius: 999px;
+  background: var(--accent);
+  color: #fff;
+  font-size: 11px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.admin-media-card-body {
+  display: grid;
+  gap: 8px;
+  padding: 12px;
+  margin-top: auto;
+}
+
+.admin-media-title {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.admin-media-card-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.admin-media-btn {
+  min-height: 34px;
+  padding: 0 10px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--text);
+  font: inherit;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.admin-media-btn.is-active {
+  border-color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 18%, transparent);
+}
+
+.admin-media-add {
+  display: grid;
+  gap: 14px;
+}
+
+.admin-upload-drop {
+  display: grid;
+  gap: 6px;
+  padding: 16px;
+  border: 1px dashed var(--line);
+  border-radius: 14px;
+  background: var(--bg);
+  cursor: pointer;
+}
+
+.admin-upload-drop span {
+  color: var(--text-secondary);
+  font-size: 13px;
+}
+
+.admin-upload-drop input[type="file"] {
+  width: 100%;
+  min-height: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+}
+
+.admin-media-url-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 10px;
+  align-items: end;
+}
+
+.admin-library {
+  display: grid;
+  gap: 12px;
+  padding: 16px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: var(--bg);
+}
+
+.admin-library-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px 16px;
+  align-items: flex-end;
+}
+
+.admin-library-toolbar {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 160px;
+  gap: 10px;
+}
+
+.admin-library-toolbar input,
+.admin-library-toolbar select {
+  width: 100%;
+  min-height: 42px;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--paper);
+  color: var(--ink);
+  font: inherit;
+}
+
+.admin-library-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  grid-auto-rows: max-content;
+  align-items: start;
+  gap: 12px;
+  max-height: min(70vh, 720px);
+  overflow: auto;
+  padding-right: 4px;
+}
+
+.admin-library-card {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 8px;
+  width: 100%;
+  min-width: 0;
+  min-height: 188px;
+  height: auto;
+  padding: 0;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--paper);
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.admin-library-card .admin-media-thumb {
+  height: 132px;
+  min-height: 132px;
+  flex-basis: 132px;
+}
+
+.admin-library-card:hover:not(.is-attached),
+.admin-library-card:focus-visible:not(.is-attached) {
+  border-color: var(--accent);
+  outline: none;
+}
+
+.admin-media-thumb.is-broken::after {
+  content: "Preview unavailable";
+  display: grid;
+  place-items: center;
+  width: 100%;
+  height: 100%;
+  color: var(--text-secondary);
+  font-size: 13px;
+}
+
+.admin-library-card.is-attached {
+  opacity: 0.55;
+  cursor: default;
+}
+
+.admin-library-card-meta {
+  display: grid;
+  gap: 2px;
+  padding: 0 10px 10px;
+}
+
+.admin-library-card-meta strong,
+.admin-library-card-meta span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.admin-library-card-meta strong {
+  font-size: 13px;
+}
+
+.admin-library-card-meta span {
+  color: var(--text-secondary);
+  font-size: 12px;
+}
+
+.admin-library-type {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  padding: 2px 7px;
+  border-radius: 999px;
+  background: rgba(15, 17, 21, 0.82);
+  color: #fff;
+  font-size: 10px;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.admin-link-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+
+@media (max-width: 720px) {
+  .admin-library-toolbar,
+  .admin-media-url-row {
+    grid-template-columns: 1fr;
+  }
 }
 
 @media (max-width: 900px) {

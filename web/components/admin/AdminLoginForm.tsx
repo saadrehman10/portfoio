@@ -25,14 +25,14 @@ export function AdminLoginForm() {
       setError("Invalid username or password.");
       return;
     }
-    const next = searchParams.get("next") || "/admin/dashboard";
+    const next = searchParams.get("next") || "/admin/categories";
     window.location.assign(next);
   }
 
   return (
     <form className="admin-login" onSubmit={onSubmit}>
       <h1>Admin sign in</h1>
-      <p className="meta">Manage which projects appear on the public site.</p>
+      <p className="meta">Create categories, projects, media, and homepage order.</p>
       <label>
         Username
         <input

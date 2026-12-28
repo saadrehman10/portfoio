@@ -37,6 +37,7 @@ function decorateRaw(item: {
     hue: leaf?.hue ?? "#1c2430",
     accent: leaf?.accent ?? "#e7b15a",
     kind: leaf?.kind ?? "product",
+    categoryLabel: leaf?.label ?? item.category,
   });
 }
 

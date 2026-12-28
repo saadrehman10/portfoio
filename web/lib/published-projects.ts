@@ -103,12 +103,9 @@ function publishRow(
 }
 
 export async function getPublishedProjects(): Promise<Project[]> {
-  const [rows, visibility] = await Promise.all([getAdminProjectRows(), readMediaVisibility()]);
-  const hidden = hiddenMediaSet(visibility);
-  const bundledSlugs = new Set(getBundledProjects().map((project) => project.slug));
-  return rows
-    .filter((project) => project.active)
-    .map((row) => publishRow(row, hidden, bundledSlugs));
+  const { publishedProjects, readPortfolio } = await import("./portfolio");
+  const store = await readPortfolio();
+  return publishedProjects(store);
 }
 
 export async function getPublishedProject(slug: string) {
@@ -155,9 +152,8 @@ export async function getFeaturedPublishedProjects(): Promise<Project[]> {
 }
 
 export async function getWorkPageLayout() {
-  const { resolveWorkLayout } = await import("./site-config");
-  const config = await readSiteConfig();
-  return resolveWorkLayout(config);
+  const { readPortfolio, workLayoutFromPortfolio } = await import("./portfolio");
+  return workLayoutFromPortfolio(await readPortfolio());
 }
 
 export async function getDashboardStats() {

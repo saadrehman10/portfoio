@@ -1,4 +1,5 @@
-export type ProjectCategory = "unity" | "unreal" | "ai" | "three-d" | "xr";
+/** Category ids are admin-defined slugs (seeded with unity | unreal | ai | three-d | xr). */
+export type ProjectCategory = string;
 
 export type ProjectKind = "product" | "character" | "space" | "motion";
 
@@ -6,13 +7,16 @@ export type Project = {
   slug: string;
   title: string;
   category: ProjectCategory;
+  categoryLabel?: string;
   folder: string;
   summary: string;
+  description?: string;
   cover: string;
   media: string[];
   year: string;
   role: string;
   services: string[];
+  links?: Array<{ label: string; href: string }>;
   hue: string;
   accent: string;
   kind: ProjectKind;
@@ -103,6 +107,6 @@ export function categoryGroupFor(category: ProjectCategory) {
 
 export const categoryOrder: Leaf[] = categoryGroups.flatMap((group) => group.sections);
 
-export function categoryLabel(category: ProjectCategory) {
-  return categoryOrder.find((leaf) => leaf.id === category)?.label ?? category;
+export function categoryLabel(category: ProjectCategory, fallback?: string) {
+  return fallback || categoryOrder.find((leaf) => leaf.id === category)?.label || category;
 }

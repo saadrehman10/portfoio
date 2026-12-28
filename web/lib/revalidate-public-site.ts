@@ -9,9 +9,8 @@ export function revalidatePublicSite() {
   revalidatePath("/services");
   revalidatePath("/contact");
   revalidatePath("/reviews");
-  revalidatePath("/admin/dashboard");
+  revalidatePath("/admin/categories");
   revalidatePath("/admin/projects");
-  revalidatePath("/admin/configuration");
   revalidatePath("/admin/homepage");
   revalidatePath("/admin/reviews");
   revalidatePath("/admin/settings");

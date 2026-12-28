@@ -1,6 +1,53 @@
-# Git LFS only for files that historically exceed GitHub's 100MB hard limit.
-# Prefer normal Git blobs for portfolio media so Vercel gets real files (not LFS pointers).
-Assets/Configurator/2026-05-19 23-40-10.mp4 filter=lfs diff=lfs merge=lfs -text
+# Git LFS for media already stored as LFS objects, including the file over GitHub's 100MB limit.
+# Paths with spaces must be quoted so Git applies the LFS filter to the full filename.
+# Other portfolio media stays as normal Git files so Vercel receives real files, not LFS pointers.
+"Assets/2d/Blueprint Illustrator/vecteezy_isometric-animation-illustrating-industrial-logistics-and_76305360.mp4" filter=lfs diff=lfs merge=lfs -text
+"Assets/2d/explainer/Polyurethane Leak Seal Process.mp4" filter=lfs diff=lfs merge=lfs -text
+"Assets/3D/3D product GIF/1787346447566.gif" filter=lfs diff=lfs merge=lfs -text
+"Assets/3D/3D product GIF/2.gif" filter=lfs diff=lfs merge=lfs -text
+"Assets/3D/Anime_/2/turnable.mp4" filter=lfs diff=lfs merge=lfs -text
+"Assets/3D/App Animation/1.mp4" filter=lfs diff=lfs merge=lfs -text
+"Assets/3D/Bird/red kite.mp4" filter=lfs diff=lfs merge=lfs -text
+"Assets/3D/CGI/3.mp4" filter=lfs diff=lfs merge=lfs -text
+"Assets/3D/CGI/4.mp4" filter=lfs diff=lfs merge=lfs -text
+"Assets/3D/CGI/5.mp4" filter=lfs diff=lfs merge=lfs -text
+"Assets/3D/Cars/Porsche 911 Turbo CGI Animation.mp4" filter=lfs diff=lfs merge=lfs -text
+"Assets/3D/Product animation/1.mp4" filter=lfs diff=lfs merge=lfs -text
+"Assets/3D/Product animation/GOpresso.mp4" filter=lfs diff=lfs merge=lfs -text
+"Assets/3D/Product animation/LED Mask.mp4" filter=lfs diff=lfs merge=lfs -text
+"Assets/3D/Product animation/LED Therapy.mp4" filter=lfs diff=lfs merge=lfs -text
+"Assets/3D/Product animation/PS5 Unoffical Commercial AD.mp4" filter=lfs diff=lfs merge=lfs -text
+"Assets/3D/Product animation/StiX 380.mp4" filter=lfs diff=lfs merge=lfs -text
+"Assets/3D/Product animation/airpods.mp4" filter=lfs diff=lfs merge=lfs -text
+"Assets/3D/Ryan character Animation/Belly_Charge Animation.mp4" filter=lfs diff=lfs merge=lfs -text
+"Assets/3D/Trey Anime character/Fox_Girl_Vrm Test.mp4" filter=lfs diff=lfs merge=lfs -text
+"Assets/3D/character animation/Mocha_50sec_Beauty Render.mp4" filter=lfs diff=lfs merge=lfs -text
+"Assets/3D/character animation/dancing animation.mp4" filter=lfs diff=lfs merge=lfs -text
+"Assets/3D/organic/3.mp4" filter=lfs diff=lfs merge=lfs -text
+"Assets/3D/training video/1.mp4" filter=lfs diff=lfs merge=lfs -text
+"Assets/3D/website animation/1.mp4" filter=lfs diff=lfs merge=lfs -text
+"Assets/AI/Product/Gummy Bears.mp4" filter=lfs diff=lfs merge=lfs -text
+"Assets/AI/Product/Gun part/Glock_19.mp4" filter=lfs diff=lfs merge=lfs -text
+"Assets/AI/Website animation/2.mp4" filter=lfs diff=lfs merge=lfs -text
+"Assets/AI/Website animation/4.mp4" filter=lfs diff=lfs merge=lfs -text
+"Assets/Configurator/1.mp4" filter=lfs diff=lfs merge=lfs -text
+"Assets/Configurator/2026-05-19 23-40-10.mp4" filter=lfs diff=lfs merge=lfs -text
+"Assets/Industrial visualization/2.mp4" filter=lfs diff=lfs merge=lfs -text
+"Assets/Jon/AI Obot Cards Animation - Without Text Animation (Without Preview).mp4" filter=lfs diff=lfs merge=lfs -text
+"Assets/Jon/Card Animation (Without Preview) (160 x 601).mp4" filter=lfs diff=lfs merge=lfs -text
+"Assets/Jon/Card Animation (Without Preview) (336 x 280).mp4" filter=lfs diff=lfs merge=lfs -text
+"Assets/Jon/GIFs/Card Animation (160 x 601).gif" filter=lfs diff=lfs merge=lfs -text
+"Assets/Jon/GIFs/Card Animation (300 x 250).gif" filter=lfs diff=lfs merge=lfs -text
+"Assets/Jon/Methodology 4K.mp4" filter=lfs diff=lfs merge=lfs -text
+"Assets/SaaS apple style video/DraftSEO.mp4" filter=lfs diff=lfs merge=lfs -text
+"Assets/SaaS apple style video/Scire.mp4" filter=lfs diff=lfs merge=lfs -text
+"Assets/Untiy/Unity Game/CrackMatch.mp4" filter=lfs diff=lfs merge=lfs -text
+"Assets/Untiy/Unity Game/Movie_002.mp4" filter=lfs diff=lfs merge=lfs -text
+"Assets/Untiy/character/character.webm" filter=lfs diff=lfs merge=lfs -text
+"Assets/hdri/citrus_orchard_road_puresky_4k.hdr" filter=lfs diff=lfs merge=lfs -text
+"Assets/hdri/studio_wizja_03_4k.hdr" filter=lfs diff=lfs merge=lfs -text
+"Assets/hdri/wooden_studio_10_4k.hdr" filter=lfs diff=lfs merge=lfs -text
+"Assets/horseman-horse/Horse animation/2.mp4" filter=lfs diff=lfs merge=lfs -text
 
 # New Unreal RTS Mayram assets: always store as normal Git files (no LFS)
 Assets/Unreal/RTS_Mayram/** filter= diff= merge= text=auto

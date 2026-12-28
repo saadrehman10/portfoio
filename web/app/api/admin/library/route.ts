@@ -1,11 +1,10 @@
 import { NextResponse } from "next/server";
 import { isAdminSession } from "@/lib/admin-auth";
-import { getDashboardStats } from "@/lib/published-projects";
+import { readMediaLibrary } from "@/lib/media-library";
 
 export async function GET() {
   if (!(await isAdminSession())) {
     return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
   }
-  const stats = await getDashboardStats();
-  return NextResponse.json(stats);
+  return NextResponse.json({ items: await readMediaLibrary() });
 }
