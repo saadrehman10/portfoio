@@ -25,7 +25,7 @@
     },
     "unity-unity-character": {
       "active": true,
-      "cover": "/assets/Untiy/character/character.webm"
+      "cover": "/assets/Untiy/character/character.mp4"
     },
     "unity-nature": {
       "active": true,
@@ -37,7 +37,7 @@
     },
     "unity-unity-game": {
       "active": true,
-      "cover": "/assets/Untiy/Unity%20Game/Movie_002.mp4"
+      "cover": "/assets/Untiy/Unity%20Game/Movie%20002.mp4"
     },
     "unity-viva-play": {
       "active": false,

@@ -1,7 +1,6 @@
 import { cache } from "react";
-import { unstable_noStore as noStore } from "next/cache";
-import { mkdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
+import { readCmsText, writeCmsText } from "./cms-json";
 import type { Project } from "./content";
 import { isEmbed, isVideo } from "./media";
 import type {
@@ -79,7 +78,7 @@ const DEFAULT_HOME: PortfolioHome = {
   headline: "Real-time simulation. Intelligent physical systems.",
   description:
     "I architect Unreal Engine 5 (C++) simulations, synthetic computer-vision pipelines, and production XR/3D applications—bridging real-time physics with autonomous AI systems.",
-  heroMedia: "/assets/Untiy/Unity%20Game/Movie_002.mp4",
+  heroMedia: "/assets/Untiy/Unity%20Game/Movie%20002.mp4",
   featuredSlugs: [],
 };
 
@@ -261,7 +260,8 @@ export function normalizePortfolio(raw: unknown): PortfolioStore {
 
 async function readLocal(): Promise<PortfolioStore> {
   try {
-    const raw = await readFile(FILE, "utf8");
+    const raw = await readCmsText(FILE);
+    if (!raw) return buildSeedPortfolio();
     return normalizePortfolio(JSON.parse(raw));
   } catch {
     return buildSeedPortfolio();
@@ -269,7 +269,6 @@ async function readLocal(): Promise<PortfolioStore> {
 }
 
 async function readPortfolioImpl(): Promise<PortfolioStore> {
-  noStore();
   return readLocal();
 }
 
@@ -280,8 +279,7 @@ export async function writePortfolio(store: PortfolioStore) {
     ...store,
     updatedAt: new Date().toISOString(),
   });
-  await mkdir(path.dirname(FILE), { recursive: true });
-  await writeFile(FILE, `${JSON.stringify(next, null, 2)}\n`, "utf8");
+  await writeCmsText(FILE, `${JSON.stringify(next, null, 2)}\n`);
   return next;
 }
 

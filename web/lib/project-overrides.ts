@@ -1,7 +1,6 @@
 import { cache } from "react";
-import { unstable_noStore as noStore } from "next/cache";
-import { readFile, writeFile, mkdir } from "node:fs/promises";
 import path from "node:path";
+import { readCmsText, writeCmsText } from "./cms-json";
 import type { ProjectCategory } from "./content";
 
 export type ProjectStoryBlock = {
@@ -44,7 +43,8 @@ function localPath() {
 
 async function readLocal(): Promise<ProjectOverridesStore> {
   try {
-    const raw = await readFile(localPath(), "utf8");
+    const raw = await readCmsText(localPath());
+    if (!raw) return EMPTY;
     return JSON.parse(raw) as ProjectOverridesStore;
   } catch {
     return EMPTY;
@@ -52,13 +52,10 @@ async function readLocal(): Promise<ProjectOverridesStore> {
 }
 
 async function writeLocal(data: ProjectOverridesStore) {
-  const dir = path.dirname(localPath());
-  await mkdir(dir, { recursive: true });
-  await writeFile(localPath(), JSON.stringify(data, null, 2), "utf8");
+  await writeCmsText(localPath(), JSON.stringify(data, null, 2));
 }
 
 async function readProjectOverridesImpl(): Promise<ProjectOverridesStore> {
-  noStore();
   return readLocal();
 }
 

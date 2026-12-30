@@ -94,4 +94,4 @@ export const trustEvidenceSlugs = [
   "explainer-app-animation",
 ] as const;
 
-export const HERO_FALLBACK_MEDIA = "/assets/Untiy/Unity%20Game/Movie_002.mp4";
+export const HERO_FALLBACK_MEDIA = "/assets/Untiy/Unity%20Game/Movie%20002.mp4";

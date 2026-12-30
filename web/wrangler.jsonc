@@ -1,0 +1,41 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "itsaad-portfolio",
+  "main": ".open-next/worker.js",
+  "compatibility_date": "2026-12-30",
+  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  "assets": {
+    "directory": ".open-next/assets",
+    "binding": "ASSETS"
+  },
+  "services": [
+    {
+      "binding": "WORKER_SELF_REFERENCE",
+      "service": "itsaad-portfolio"
+    }
+  ],
+  "r2_buckets": [
+    {
+      "binding": "MEDIA_BUCKET",
+      "bucket_name": "itsaad-portfolio"
+    }
+  ],
+  "workers_dev": false,
+  "routes": [
+    {
+      "pattern": "itsaad.dev",
+      "custom_domain": true
+    },
+    {
+      "pattern": "www.itsaad.dev",
+      "custom_domain": true
+    },
+    {
+      "pattern": "cf-preview.itsaad.dev",
+      "custom_domain": true
+    }
+  ],
+  "observability": {
+    "enabled": true
+  }
+}

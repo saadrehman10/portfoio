@@ -3,6 +3,7 @@ import { formatRating, getPublicWrittenReviews, REVIEW_ATTRIBUTION } from "@/lib
 import { readSiteConfig } from "@/lib/site-config";
 
 export const instant = false;
+export const dynamic = "force-static";
 
 export const metadata = {
   title: "Client Feedback | Saad ur Rehman",

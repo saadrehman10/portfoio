@@ -3,6 +3,7 @@ import { MODEL_3D_EXTENSIONS, resolveViewerDisplayOptions } from "@/lib/model-vi
 import { readSiteConfig } from "@/lib/site-config";
 
 export const instant = false;
+export const dynamic = "force-static";
 
 export const metadata = {
   title: "3D viewer | Saad",

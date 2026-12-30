@@ -25,6 +25,9 @@ Desktop.ini
 
 # public/assets is a local junction to /Assets — track Assets/ only once
 web/public/assets/
+web/.open-next/
+web/.dev.vars
+web/.wrangler/
 
 # Local admin uploads stay on disk; commit chosen media through Assets or a dedicated publish step
 web/public/uploads/

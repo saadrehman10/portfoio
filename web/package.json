@@ -10,13 +10,18 @@
     "sync-projects": "node scripts/sync-projects.mjs",
     "prepare-assets": "node scripts/prepare-assets.mjs",
     "vercel-build": "npm run prepare-assets && npm run build",
+    "preview": "opennextjs-cloudflare build && opennextjs-cloudflare preview",
+    "deploy": "node scripts/cf-build.mjs && opennextjs-cloudflare deploy",
+    "cf-build": "node scripts/cf-build.mjs",
+    "cf-typegen": "wrangler types --env-interface CloudflareEnv cloudflare-env.d.ts",
     "build:folder": "next build && node scripts/copy-build-folder.mjs"
   },
   "dependencies": {
+    "@opennextjs/cloudflare": "^1.21.2",
     "@react-three/drei": "^10.7.9",
     "@react-three/fiber": "^9.8.2",
     "@vercel/blob": "^3.0.1",
-    "next": "16.4.3",
+    "next": "^16.5.3",
     "react": "19.3.0",
     "react-dom": "19.3.0",
     "three": "^0.186.1"
@@ -27,8 +32,9 @@
     "@types/react-dom": "^19",
     "@types/three": "^0.186.0",
     "eslint": "^9",
-    "eslint-config-next": "16.4.3",
+    "eslint-config-next": "^16.5.3",
     "typescript": "^5",
-    "vercel": "^65.3.1"
+    "vercel": "^65.3.1",
+    "wrangler": "^4.177.0"
   }
 }

@@ -63,7 +63,7 @@ const store = {
     headline: "Real-time software. Intelligent systems.",
     description:
       "I build Unity and Unreal experiences, AI and computer-vision features, and XR products—helping teams ship interactive software that feels sharp in-engine and smart in production.",
-    heroMedia: "/assets/Untiy/Unity%20Game/Movie_002.mp4",
+    heroMedia: "/assets/Untiy/Unity%20Game/Movie%20002.mp4",
     featuredSlugs: preferredFeatured.filter((slug) => seeded.some((project) => project.slug === slug)),
   },
   work: {

@@ -1,6 +1,6 @@
 import { cache } from "react";
 import { unstable_noStore as noStore } from "next/cache";
-import { readFile, writeFile, mkdir, access } from "node:fs/promises";
+import { cmsTextExists, deleteCmsText, readCmsText, writeCmsText } from "./cms-json";
 import path from "node:path";
 import { categoryGroups, type ProjectCategory } from "./content";
 import {
@@ -82,7 +82,8 @@ function previousPath() {
 
 async function readJsonFile(filePath: string): Promise<unknown | null> {
   try {
-    const raw = await readFile(filePath, "utf8");
+    const raw = await readCmsText(filePath);
+    if (!raw) return null;
     return JSON.parse(raw) as unknown;
   } catch {
     return null;
@@ -90,9 +91,7 @@ async function readJsonFile(filePath: string): Promise<unknown | null> {
 }
 
 async function writeJsonFile(filePath: string, data: unknown) {
-  const dir = path.dirname(filePath);
-  await mkdir(dir, { recursive: true });
-  await writeFile(filePath, JSON.stringify(data, null, 2), "utf8");
+  await writeCmsText(filePath, JSON.stringify(data, null, 2));
 }
 
 function mergeOrdered<T extends string>(
@@ -311,7 +310,6 @@ export function normalizeSiteConfig(partial: unknown): SiteConfigStore {
 }
 
 async function readSiteConfigImpl(): Promise<SiteConfigStore> {
-  noStore();
   const local = await readJsonFile(publishedPath());
   return normalizeSiteConfig(local);
 }
@@ -329,11 +327,7 @@ export async function writeSiteConfig(data: SiteConfigStore) {
 
 export async function readSiteConfigDraft(): Promise<SiteConfigStore | null> {
   noStore();
-  try {
-    await access(draftPath());
-  } catch {
-    return null;
-  }
+  if (!(await cmsTextExists(draftPath()))) return null;
   const raw = await readJsonFile(draftPath());
   return normalizeSiteConfig(raw);
 }
@@ -356,22 +350,12 @@ export async function publishSiteConfigDraft() {
   const current = await readSiteConfig();
   await writeJsonFile(previousPath(), current);
   const published = await writeSiteConfig(draft);
-  try {
-    const { unlink } = await import("node:fs/promises");
-    await unlink(draftPath());
-  } catch {
-    /* ignore */
-  }
+  await deleteCmsText(draftPath());
   return { config: published, hadDraft: true };
 }
 
 export async function hasPreviousSiteConfig() {
-  try {
-    await access(previousPath());
-    return true;
-  } catch {
-    return false;
-  }
+  return cmsTextExists(previousPath());
 }
 
 export async function rollbackSiteConfig() {
@@ -384,13 +368,8 @@ export async function rollbackSiteConfig() {
 }
 
 export async function discardSiteConfigDraft() {
-  try {
-    const { unlink } = await import("node:fs/promises");
-    await unlink(draftPath());
-    return true;
-  } catch {
-    return false;
-  }
+  await deleteCmsText(draftPath());
+  return true;
 }
 
 export async function readEditableSiteConfig(): Promise<{

@@ -1,6 +1,8 @@
 import { randomBytes, scryptSync, timingSafeEqual } from "node:crypto";
-import { mkdir, readFile, writeFile } from "node:fs/promises";
+import { readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
+import { readCmsText, writeCmsText } from "./cms-json";
+import { getMediaBucket } from "./cloudflare-bindings";
 
 export type StoredAdminCredentials = {
   username: string;
@@ -59,7 +61,8 @@ function parseStored(raw: string): StoredAdminCredentials | null {
 
 async function readLocalCredentials() {
   try {
-    return parseStored(await readFile(FILE, "utf8"));
+    const raw = await readCmsText(FILE);
+    return raw ? parseStored(raw) : null;
   } catch {
     return null;
   }
@@ -82,14 +85,19 @@ async function readBlobCredentials() {
   }
 }
 
+async function readStoredCredentials() {
+  if (await getMediaBucket()) return readLocalCredentials();
+  return process.env.VERCEL ? readBlobCredentials() : readLocalCredentials();
+}
+
 export async function readAdminUsername() {
-  const stored = process.env.VERCEL ? await readBlobCredentials() : await readLocalCredentials();
+  const stored = await readStoredCredentials();
   if (stored?.username) return stored.username;
   return envCredentials()?.username ?? "";
 }
 
 export async function verifyAdminCredentials(username: string, password: string) {
-  const stored = process.env.VERCEL ? await readBlobCredentials() : await readLocalCredentials();
+  const stored = await readStoredCredentials();
   if (stored) return verifyStored(stored, username, password);
 
   const env = envCredentials();
@@ -98,8 +106,7 @@ export async function verifyAdminCredentials(username: string, password: string)
 }
 
 async function writeLocalCredentials(credentials: StoredAdminCredentials) {
-  await mkdir(path.dirname(FILE), { recursive: true });
-  await writeFile(FILE, `${JSON.stringify(credentials, null, 2)}\n`, "utf8");
+  await writeCmsText(FILE, `${JSON.stringify(credentials, null, 2)}\n`);
 }
 
 async function writeBlobCredentials(credentials: StoredAdminCredentials) {
@@ -139,6 +146,10 @@ async function updateLocalEnv(username: string, password: string) {
 
 export async function saveAdminCredentials(username: string, password: string) {
   const stored = createStoredCredentials(username, password);
+  if (await getMediaBucket()) {
+    await writeLocalCredentials(stored);
+    return;
+  }
   if (process.env.VERCEL) {
     await writeBlobCredentials(stored);
     return;

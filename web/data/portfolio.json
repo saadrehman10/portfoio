@@ -233,14 +233,14 @@
       "description": "Character animation — 3D/character animation.",
       "year": "2024–2026",
       "role": "Lead Technical Developer",
-      "cover": "/assets/3D/character%20animation/dancing%20animation.mp4",
+      "cover": "/assets/3D/character%20animation/Dancing%20Animation.mp4",
       "media": [
         {
-          "src": "/assets/3D/character%20animation/dancing%20animation.mp4",
+          "src": "/assets/3D/character%20animation/Dancing%20Animation.mp4",
           "type": "video"
         },
         {
-          "src": "/assets/3D/character%20animation/Mocha_50sec_Beauty%20Render.mp4",
+          "src": "/assets/3D/character%20animation/Mocha%2050Sec%20Beauty%20Render.mp4",
           "type": "video"
         }
       ],
@@ -389,10 +389,10 @@
       "description": "Trey anime character — 3D/Trey Anime character.",
       "year": "2024–2026",
       "role": "Lead Technical Developer",
-      "cover": "/assets/3D/Trey%20Anime%20character/Fox_Girl_Vrm%20Test.mp4",
+      "cover": "/assets/3D/Trey%20Anime%20character/Fox%20Girl%20Vrm%20Test.mp4",
       "media": [
         {
-          "src": "/assets/3D/Trey%20Anime%20character/Fox_Girl_Vrm%20Test.mp4",
+          "src": "/assets/3D/Trey%20Anime%20character/Fox%20Girl%20Vrm%20Test.mp4",
           "type": "video"
         }
       ],
@@ -1493,7 +1493,7 @@
       "description": "Unity character — Untiy/character.",
       "year": "2024–2026",
       "role": "Sole Unity & C# Engineer",
-      "cover": "/assets/Untiy/character/character.webm",
+      "cover": "/assets/Untiy/character/character.mp4",
       "media": [
         {
           "src": "/assets/Untiy/character/After/Screenshot%202026-03-05%20002121%20(1).png",
@@ -1508,7 +1508,7 @@
           "type": "image"
         },
         {
-          "src": "/assets/Untiy/character/character.webm",
+          "src": "/assets/Untiy/character/character.mp4",
           "type": "video"
         },
         {
@@ -1616,7 +1616,7 @@
           "type": "video"
         },
         {
-          "src": "/assets/Untiy/Unity%20Game/Movie_002.mp4",
+          "src": "/assets/Untiy/Unity%20Game/Movie%20002.mp4",
           "type": "video"
         }
       ],
@@ -1874,7 +1874,7 @@
     "eyebrow": "Saad ur Rehman / Real-Time Simulation · Physical AI · Unreal Engine 5 · XR",
     "headline": "Real-time simulation. Intelligent physical systems.",
     "description": "I architect Unreal Engine 5 (C++) simulations, synthetic computer-vision pipelines, and production XR/3D applications—bridging real-time physics with autonomous AI systems.",
-    "heroMedia": "/assets/Untiy/Unity%20Game/Movie_002.mp4",
+    "heroMedia": "/assets/Untiy/Unity%20Game/Movie%20002.mp4",
     "featuredSlugs": [
       "ue5-lidar-robotics-telemetry",
       "unity-unity-game",

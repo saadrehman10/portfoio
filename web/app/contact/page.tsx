@@ -3,6 +3,7 @@ import { ContactForm } from "@/components/ContactForm";
 import { readSiteConfig } from "@/lib/site-config";
 
 export const instant = false;
+export const dynamic = "force-static";
 
 export const metadata = {
   title: "Contact | Saad ur Rehman",

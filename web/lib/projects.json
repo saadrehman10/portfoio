@@ -84,10 +84,10 @@
     "title": "Character animation",
     "folder": "3D/character animation",
     "summary": "Character animation — 3D/character animation.",
-    "cover": "/assets/3D/character%20animation/dancing%20animation.mp4",
+    "cover": "/assets/3D/character%20animation/Dancing%20Animation.mp4",
     "media": [
-      "/assets/3D/character%20animation/dancing%20animation.mp4",
-      "/assets/3D/character%20animation/Mocha_50sec_Beauty%20Render.mp4"
+      "/assets/3D/character%20animation/Dancing%20Animation.mp4",
+      "/assets/3D/character%20animation/Mocha%2050Sec%20Beauty%20Render.mp4"
     ]
   },
   {
@@ -147,9 +147,9 @@
     "title": "Trey anime character",
     "folder": "3D/Trey Anime character",
     "summary": "Trey anime character — 3D/Trey Anime character.",
-    "cover": "/assets/3D/Trey%20Anime%20character/Fox_Girl_Vrm%20Test.mp4",
+    "cover": "/assets/3D/Trey%20Anime%20character/Fox%20Girl%20Vrm%20Test.mp4",
     "media": [
-      "/assets/3D/Trey%20Anime%20character/Fox_Girl_Vrm%20Test.mp4"
+      "/assets/3D/Trey%20Anime%20character/Fox%20Girl%20Vrm%20Test.mp4"
     ]
   },
   {
@@ -663,12 +663,12 @@
     "title": "Unity character",
     "folder": "Untiy/character",
     "summary": "Unity character — Untiy/character.",
-    "cover": "/assets/Untiy/character/character.webm",
+    "cover": "/assets/Untiy/character/character.mp4",
     "media": [
       "/assets/Untiy/character/After/Screenshot%202026-03-05%20002121%20(1).png",
       "/assets/Untiy/character/After/Screenshot%202026-03-05%20003013%20(1).png",
       "/assets/Untiy/character/character.png",
-      "/assets/Untiy/character/character.webm",
+      "/assets/Untiy/character/character.mp4",
       "/assets/Untiy/character/WhatsApp%20Image%202026-03-03%20at%2020.30.53(1)%20(2).jpeg"
     ]
   },
@@ -713,7 +713,7 @@
     "cover": "/assets/Untiy/Unity%20Game/CrackMatch.mp4",
     "media": [
       "/assets/Untiy/Unity%20Game/CrackMatch.mp4",
-      "/assets/Untiy/Unity%20Game/Movie_002.mp4"
+      "/assets/Untiy/Unity%20Game/Movie%20002.mp4"
     ]
   },
   {

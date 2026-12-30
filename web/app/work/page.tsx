@@ -5,6 +5,7 @@ import { readPortfolio } from "@/lib/portfolio";
 import { buildDefaultWorkPage } from "@/lib/cms/work-page-defaults";
 
 export const instant = false;
+export const dynamic = "force-static";
 
 export const metadata = { title: "Work | Saad" };
 

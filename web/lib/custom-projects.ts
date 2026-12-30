@@ -1,7 +1,6 @@
 import { cache } from "react";
-import { unstable_noStore as noStore } from "next/cache";
-import { readFile, writeFile, mkdir } from "node:fs/promises";
 import path from "node:path";
+import { readCmsText, writeCmsText } from "./cms-json";
 import type { ProjectCategory } from "./content";
 
 export type CustomProjectRecord = {
@@ -27,7 +26,8 @@ function localPath() {
 
 async function readLocal(): Promise<CustomProjectsStore> {
   try {
-    const raw = await readFile(localPath(), "utf8");
+    const raw = await readCmsText(localPath());
+    if (!raw) return EMPTY;
     const parsed = JSON.parse(raw) as CustomProjectsStore;
     if (!parsed || !Array.isArray(parsed.projects)) return EMPTY;
     return { version: 1, projects: parsed.projects };
@@ -37,13 +37,10 @@ async function readLocal(): Promise<CustomProjectsStore> {
 }
 
 async function writeLocal(data: CustomProjectsStore) {
-  const dir = path.dirname(localPath());
-  await mkdir(dir, { recursive: true });
-  await writeFile(localPath(), JSON.stringify(data, null, 2), "utf8");
+  await writeCmsText(localPath(), JSON.stringify(data, null, 2));
 }
 
 async function readCustomProjectsImpl(): Promise<CustomProjectsStore> {
-  noStore();
   return readLocal();
 }
 

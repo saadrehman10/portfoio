@@ -20,9 +20,9 @@
 "Assets/3D/Product animation/StiX 380.mp4" filter=lfs diff=lfs merge=lfs -text
 "Assets/3D/Product animation/airpods.mp4" filter=lfs diff=lfs merge=lfs -text
 "Assets/3D/Ryan character Animation/Belly_Charge Animation.mp4" filter=lfs diff=lfs merge=lfs -text
-"Assets/3D/Trey Anime character/Fox_Girl_Vrm Test.mp4" filter=lfs diff=lfs merge=lfs -text
-"Assets/3D/character animation/Mocha_50sec_Beauty Render.mp4" filter=lfs diff=lfs merge=lfs -text
-"Assets/3D/character animation/dancing animation.mp4" filter=lfs diff=lfs merge=lfs -text
+"Assets/3D/Trey Anime character/Fox Girl Vrm Test.mp4" filter=lfs diff=lfs merge=lfs -text
+"Assets/3D/character animation/Mocha 50Sec Beauty Render.mp4" filter=lfs diff=lfs merge=lfs -text
+"Assets/3D/character animation/Dancing Animation.mp4" filter=lfs diff=lfs merge=lfs -text
 "Assets/3D/organic/3.mp4" filter=lfs diff=lfs merge=lfs -text
 "Assets/3D/training video/1.mp4" filter=lfs diff=lfs merge=lfs -text
 "Assets/3D/website animation/1.mp4" filter=lfs diff=lfs merge=lfs -text
@@ -42,8 +42,8 @@
 "Assets/SaaS apple style video/DraftSEO.mp4" filter=lfs diff=lfs merge=lfs -text
 "Assets/SaaS apple style video/Scire.mp4" filter=lfs diff=lfs merge=lfs -text
 "Assets/Untiy/Unity Game/CrackMatch.mp4" filter=lfs diff=lfs merge=lfs -text
-"Assets/Untiy/Unity Game/Movie_002.mp4" filter=lfs diff=lfs merge=lfs -text
-"Assets/Untiy/character/character.webm" filter=lfs diff=lfs merge=lfs -text
+"Assets/Untiy/Unity Game/Movie 002.mp4" filter=lfs diff=lfs merge=lfs -text
+"Assets/Untiy/character/character.mp4" filter=lfs diff=lfs merge=lfs -text
 "Assets/hdri/citrus_orchard_road_puresky_4k.hdr" filter=lfs diff=lfs merge=lfs -text
 "Assets/hdri/studio_wizja_03_4k.hdr" filter=lfs diff=lfs merge=lfs -text
 "Assets/hdri/wooden_studio_10_4k.hdr" filter=lfs diff=lfs merge=lfs -text

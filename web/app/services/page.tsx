@@ -2,6 +2,7 @@ import Link from "next/link";
 import { readSiteConfig } from "@/lib/site-config";
 
 export const instant = false;
+export const dynamic = "force-static";
 
 export const metadata = {
   title: "Services | Saad ur Rehman",

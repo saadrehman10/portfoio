@@ -7,6 +7,7 @@ import { readSiteConfig } from "@/lib/site-config";
 import "./home-experience.css";
 
 export const instant = false;
+export const dynamic = "force-static";
 
 export async function generateMetadata(): Promise<Metadata> {
   const catalog = await readPortfolio();

@@ -8,6 +8,7 @@ import { projectsByCategoryList } from "@/lib/project-ordering";
 import { readPortfolio } from "@/lib/portfolio";
 
 export const instant = false;
+export const dynamic = "force-static";
 
 export async function generateStaticParams() {
   const projects = await getPublishedProjects();

@@ -2,6 +2,7 @@ import { NextResponse } from "next/server";
 import { mkdir, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { isAdminSession } from "@/lib/admin-auth";
+import { getMediaBucket } from "@/lib/cloudflare-bindings";
 
 const MAX_BYTES = 100 * 1024 * 1024;
 const ALLOWED = new Set([
@@ -44,10 +45,17 @@ export async function POST(request: Request) {
 
   const stamp = Date.now();
   const filename = `${stamp}-${safeName(file.name) || `upload${ext}`}`;
-  const dir = path.join(process.cwd(), "public", "uploads");
-  await mkdir(dir, { recursive: true });
   const buffer = Buffer.from(await file.arrayBuffer());
-  await writeFile(path.join(dir, filename), buffer);
+  const bucket = await getMediaBucket();
+  if (bucket) {
+    await bucket.put(`uploads/${filename}`, buffer, {
+      httpMetadata: { contentType: file.type || "application/octet-stream" },
+    });
+  } else {
+    const dir = path.join(process.cwd(), "public", "uploads");
+    await mkdir(dir, { recursive: true });
+    await writeFile(path.join(dir, filename), buffer);
+  }
 
   const src = `/uploads/${filename}`;
   const type = [".mp4", ".webm", ".mov"].includes(ext)
